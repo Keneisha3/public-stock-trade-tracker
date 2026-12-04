@@ -1,28 +1,28 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "deep": true,
- "candidates": 9617,
- "passed": 1420,
- "no_data": 24,
+ "candidates": 9624,
+ "passed": 1419,
+ "no_data": 31,
  "ideas": [
   {
    "symbol": "MRNA",
    "name": "Moderna, Inc.",
    "momentum_12_1": 849.46,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 245.96,
    "currency": "USD",
    "ret_1m": 7.67,
-   "dollar_volume_m": 2409.2
+   "dollar_volume_m": 2409.3
   },
   {
    "symbol": "NLST",
    "name": "Netlist, Inc. Common Stock",
    "momentum_12_1": 740.57,
    "sources": [
-    "listed_us"
+    "screens"
    ],
    "price": 5.36,
    "currency": "USD",
@@ -40,7 +40,7 @@
    "price": 17.66,
    "currency": "USD",
    "ret_1m": 99.1,
-   "dollar_volume_m": 267.6
+   "dollar_volume_m": 267.7
   },
   {
    "symbol": "CLYM",
@@ -317,7 +317,7 @@
    "price": 376.18,
    "currency": "USD",
    "ret_1m": -7.89,
-   "dollar_volume_m": 3499.6
+   "dollar_volume_m": 3500.8
   },
   {
    "symbol": "PAYS",
@@ -413,7 +413,7 @@
    "price": 84.19,
    "currency": "CAD",
    "ret_1m": 16.66,
-   "dollar_volume_m": 31.4
+   "dollar_volume_m": 31.5
   },
   {
    "symbol": "HOU.TO",
@@ -521,7 +521,7 @@
    "price": 35.69,
    "currency": "USD",
    "ret_1m": -8.6,
-   "dollar_volume_m": 413.9
+   "dollar_volume_m": 415.0
   },
   {
    "symbol": "IBTA",
@@ -600,7 +600,7 @@
    "name": "Cracker Barrel Old Country Store, Inc.",
    "momentum_12_1": 138.58,
    "sources": [
-    "listed_us"
+    "screens"
    ],
    "price": 72.26,
    "currency": "USD",
@@ -661,8 +661,7 @@
    "momentum_12_1": 131.68,
    "sources": [
     "screens",
-    "news",
-    "reddit"
+    "news"
    ],
    "price": 232.17,
    "currency": "USD",
@@ -753,7 +752,7 @@
    "price": 490.43,
    "currency": "USD",
    "ret_1m": 1.35,
-   "dollar_volume_m": 21410.5
+   "dollar_volume_m": 21416.1
   },
   {
    "symbol": "VSAT",
@@ -772,7 +771,7 @@
    "name": "Chatham Lodging Trust",
    "momentum_12_1": 123.19,
    "sources": [
-    "screens"
+    "listed_us"
    ],
    "price": 15.83,
    "currency": "USD",
@@ -796,7 +795,7 @@
    "name": "Marathon Petroleum Corporation",
    "momentum_12_1": 121.78,
    "sources": [
-    "screens"
+    "listed_us"
    ],
    "price": 375.78,
    "currency": "USD",
@@ -813,7 +812,7 @@
    "price": 263.79,
    "currency": "USD",
    "ret_1m": 13.2,
-   "dollar_volume_m": 222.0
+   "dollar_volume_m": 222.2
   },
   {
    "symbol": "RUS.TO",
@@ -921,7 +920,7 @@
    "price": 15.42,
    "currency": "CAD",
    "ret_1m": 26.29,
-   "dollar_volume_m": 44.1
+   "dollar_volume_m": 44.4
   },
   {
    "symbol": "LPG",
@@ -933,7 +932,7 @@
    "price": 46.2,
    "currency": "USD",
    "ret_1m": -11.09,
-   "dollar_volume_m": 26.9
+   "dollar_volume_m": 27.0
   },
   {
    "symbol": "AMLX",
@@ -993,7 +992,7 @@
    "price": 29.61,
    "currency": "USD",
    "ret_1m": 4.85,
-   "dollar_volume_m": 108.7
+   "dollar_volume_m": 108.8
   },
   {
    "symbol": "SN",
@@ -1065,7 +1064,7 @@
    "price": 227.18,
    "currency": "USD",
    "ret_1m": 6.15,
-   "dollar_volume_m": 3574.9
+   "dollar_volume_m": 3576.1
   },
   {
    "symbol": "INSW",
@@ -1101,7 +1100,7 @@
    "price": 60.35,
    "currency": "CAD",
    "ret_1m": 7.17,
-   "dollar_volume_m": 17.8
+   "dollar_volume_m": 17.9
   },
   {
    "symbol": "BB",
@@ -1186,7 +1185,7 @@
    "price": 39.8,
    "currency": "USD",
    "ret_1m": -12.78,
-   "dollar_volume_m": 178.5
+   "dollar_volume_m": 179.2
   },
   {
    "symbol": "FNKO",
@@ -1219,12 +1218,12 @@
    "name": "Moderna, Inc.",
    "momentum_12_1": 849.46,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 245.96,
    "currency": "USD",
    "ret_1m": 7.67,
-   "dollar_volume_m": 2409.2
+   "dollar_volume_m": 2409.3
   },
   {
    "symbol": "DELL",
@@ -1237,7 +1236,7 @@
    "price": 376.18,
    "currency": "USD",
    "ret_1m": -7.89,
-   "dollar_volume_m": 3499.6
+   "dollar_volume_m": 3500.8
   },
   {
    "symbol": "HPE",
@@ -1263,14 +1262,14 @@
    "price": 490.43,
    "currency": "USD",
    "ret_1m": 1.35,
-   "dollar_volume_m": 21410.5
+   "dollar_volume_m": 21416.1
   },
   {
    "symbol": "MPC",
    "name": "Marathon Petroleum Corporation",
    "momentum_12_1": 121.78,
    "sources": [
-    "screens"
+    "listed_us"
    ],
    "price": 375.78,
    "currency": "USD",
@@ -1318,14 +1317,13 @@
    "name": "CrowdStrike Holdings, Inc.",
    "momentum_12_1": 89.47,
    "sources": [
-    "trending",
     "screens",
     "reddit"
    ],
    "price": 271.62,
    "currency": "USD",
    "ret_1m": 11.01,
-   "dollar_volume_m": 2940.8
+   "dollar_volume_m": 2952.9
   },
   {
    "symbol": "APA",
@@ -1344,14 +1342,13 @@
    "name": "Palo Alto Networks, Inc.",
    "momentum_12_1": 84.43,
    "sources": [
-    "trending",
     "screens",
     "reddit"
    ],
    "price": 461.91,
    "currency": "USD",
    "ret_1m": 31.9,
-   "dollar_volume_m": 3283.0
+   "dollar_volume_m": 3283.4
   },
   {
    "symbol": "TXN",
@@ -1363,7 +1360,7 @@
    "price": 294.63,
    "currency": "USD",
    "ret_1m": -5.72,
-   "dollar_volume_m": 2537.1
+   "dollar_volume_m": 2539.3
   },
   {
    "symbol": "VTRS",
@@ -1399,7 +1396,7 @@
    "price": 303.1,
    "currency": "USD",
    "ret_1m": 1.52,
-   "dollar_volume_m": 425.4
+   "dollar_volume_m": 425.6
   },
   {
    "symbol": "HUM",
@@ -1435,14 +1432,14 @@
    "price": 262.9,
    "currency": "USD",
    "ret_1m": -3.89,
-   "dollar_volume_m": 381.2
+   "dollar_volume_m": 381.4
   },
   {
    "symbol": "NTAP",
    "name": "NetApp, Inc.",
    "momentum_12_1": 64.71,
    "sources": [
-    "listed_us"
+    "screens"
    ],
    "price": 175.19,
    "currency": "USD",
@@ -1459,7 +1456,7 @@
    "price": 96.81,
    "currency": "CAD",
    "ret_1m": -4.0,
-   "dollar_volume_m": 612.6
+   "dollar_volume_m": 612.8
   },
   {
    "symbol": "COP",
@@ -1471,7 +1468,7 @@
    "price": 137.51,
    "currency": "USD",
    "ret_1m": -4.77,
-   "dollar_volume_m": 958.2
+   "dollar_volume_m": 958.7
   },
   {
    "symbol": "CVE.TO",
@@ -1483,7 +1480,7 @@
    "price": 40.6,
    "currency": "CAD",
    "ret_1m": 2.37,
-   "dollar_volume_m": 212.9
+   "dollar_volume_m": 213.0
   },
   {
    "symbol": "RVTY",
@@ -1508,7 +1505,7 @@
    "price": 164.58,
    "currency": "USD",
    "ret_1m": 28.47,
-   "dollar_volume_m": 724.3
+   "dollar_volume_m": 724.9
   },
   {
    "symbol": "XOM",
@@ -1520,7 +1517,7 @@
    "price": 161.37,
    "currency": "USD",
    "ret_1m": -9.07,
-   "dollar_volume_m": 2384.3
+   "dollar_volume_m": 2388.3
   },
   {
    "symbol": "TD.TO",
@@ -1532,7 +1529,7 @@
    "price": 160.49,
    "currency": "CAD",
    "ret_1m": -10.31,
-   "dollar_volume_m": 512.4
+   "dollar_volume_m": 512.5
   },
   {
    "symbol": "CVX",
@@ -1544,7 +1541,7 @@
    "price": 212.33,
    "currency": "USD",
    "ret_1m": -5.74,
-   "dollar_volume_m": 1798.5
+   "dollar_volume_m": 1800.4
   },
   {
    "symbol": "WST",
@@ -1556,7 +1553,7 @@
    "price": 365.77,
    "currency": "USD",
    "ret_1m": -10.13,
-   "dollar_volume_m": 280.4
+   "dollar_volume_m": 281.3
   },
   {
    "symbol": "IGM.TO",
@@ -1580,7 +1577,7 @@
    "price": 93.55,
    "currency": "CAD",
    "ret_1m": -0.9,
-   "dollar_volume_m": 132.3
+   "dollar_volume_m": 132.9
   },
   {
    "symbol": "CF",
@@ -1592,7 +1589,7 @@
    "price": 120.24,
    "currency": "USD",
    "ret_1m": 2.94,
-   "dollar_volume_m": 222.1
+   "dollar_volume_m": 222.5
   },
   {
    "symbol": "CNQ.TO",
@@ -1616,7 +1613,7 @@
    "price": 25.655,
    "currency": "USD",
    "ret_1m": -0.48,
-   "dollar_volume_m": 194.6
+   "dollar_volume_m": 194.7
   },
   {
    "symbol": "SWK",
@@ -1652,7 +1649,7 @@
    "price": 324.91,
    "currency": "USD",
    "ret_1m": 2.17,
-   "dollar_volume_m": 370.0
+   "dollar_volume_m": 370.4
   },
   {
    "symbol": "GWW",
@@ -1676,7 +1673,7 @@
    "price": 52.68,
    "currency": "USD",
    "ret_1m": 3.86,
-   "dollar_volume_m": 532.9
+   "dollar_volume_m": 534.3
   },
   {
    "symbol": "LMT",
@@ -1688,7 +1685,7 @@
    "price": 618.28,
    "currency": "USD",
    "ret_1m": -3.24,
-   "dollar_volume_m": 714.0
+   "dollar_volume_m": 714.8
   },
   {
    "symbol": "PWR",
@@ -1712,7 +1709,7 @@
    "price": 111.86,
    "currency": "USD",
    "ret_1m": -5.18,
-   "dollar_volume_m": 249.1
+   "dollar_volume_m": 249.2
   },
   {
    "symbol": "BEN",
@@ -1736,7 +1733,7 @@
    "price": 142.75,
    "currency": "USD",
    "ret_1m": -1.33,
-   "dollar_volume_m": 1474.2
+   "dollar_volume_m": 1477.1
   },
   {
    "symbol": "EBAY",
@@ -1808,7 +1805,7 @@
    "price": 230.29,
    "currency": "CAD",
    "ret_1m": -6.99,
-   "dollar_volume_m": 531.8
+   "dollar_volume_m": 532.1
   },
   {
    "symbol": "WAB",
@@ -1832,7 +1829,7 @@
    "price": 338.59,
    "currency": "USD",
    "ret_1m": 2.27,
-   "dollar_volume_m": 92.9
+   "dollar_volume_m": 93.1
   },
   {
    "symbol": "MPWR",
@@ -1844,7 +1841,7 @@
    "price": 1458.09,
    "currency": "USD",
    "ret_1m": 9.77,
-   "dollar_volume_m": 1385.2
+   "dollar_volume_m": 1385.9
   },
   {
    "symbol": "EXPD",
@@ -1906,7 +1903,7 @@
    "price": 155.43,
    "currency": "CAD",
    "ret_1m": -7.06,
-   "dollar_volume_m": 355.0
+   "dollar_volume_m": 355.1
   },
   {
    "symbol": "CPAY",
@@ -1942,7 +1939,7 @@
    "price": 402.18,
    "currency": "USD",
    "ret_1m": 1.71,
-   "dollar_volume_m": 592.6
+   "dollar_volume_m": 597.4
   },
   {
    "symbol": "MAR",
@@ -1966,7 +1963,7 @@
    "price": 96.22,
    "currency": "CAD",
    "ret_1m": 0.14,
-   "dollar_volume_m": 142.4
+   "dollar_volume_m": 142.5
   },
   {
    "symbol": "AMGN",
@@ -1978,7 +1975,7 @@
    "price": 477.52,
    "currency": "USD",
    "ret_1m": 3.53,
-   "dollar_volume_m": 1308.4
+   "dollar_volume_m": 1308.7
   },
   {
    "symbol": "BNS.TO",
@@ -1990,7 +1987,7 @@
    "price": 119.93,
    "currency": "CAD",
    "ret_1m": -10.83,
-   "dollar_volume_m": 378.2
+   "dollar_volume_m": 378.3
   },
   {
    "symbol": "IEX",
@@ -2050,7 +2047,7 @@
    "price": 171.8,
    "currency": "USD",
    "ret_1m": 2.59,
-   "dollar_volume_m": 1073.8
+   "dollar_volume_m": 1074.4
   },
   {
    "symbol": "GNRC",
@@ -2074,7 +2071,7 @@
    "price": 1390.95,
    "currency": "USD",
    "ret_1m": -1.31,
-   "dollar_volume_m": 4409.0
+   "dollar_volume_m": 4412.4
   },
   {
    "symbol": "IMO.TO",
@@ -2086,7 +2083,7 @@
    "price": 177.14,
    "currency": "CAD",
    "ret_1m": -0.76,
-   "dollar_volume_m": 138.8
+   "dollar_volume_m": 140.4
   },
   {
    "symbol": "PM",
@@ -2098,7 +2095,7 @@
    "price": 188.05,
    "currency": "USD",
    "ret_1m": -9.6,
-   "dollar_volume_m": 1195.4
+   "dollar_volume_m": 1196.7
   },
   {
    "symbol": "IFF",
@@ -2122,7 +2119,7 @@
    "price": 183.72,
    "currency": "CAD",
    "ret_1m": 1.82,
-   "dollar_volume_m": 234.8
+   "dollar_volume_m": 235.0
   },
   {
    "symbol": "KO",
@@ -2134,7 +2131,7 @@
    "price": 94.85,
    "currency": "USD",
    "ret_1m": 0.05,
-   "dollar_volume_m": 1988.7
+   "dollar_volume_m": 1989.2
   },
   {
    "symbol": "CSCO",
@@ -2148,7 +2145,7 @@
    "price": 109.06,
    "currency": "USD",
    "ret_1m": 5.91,
-   "dollar_volume_m": 2324.4
+   "dollar_volume_m": 2335.2
   },
   {
    "symbol": "TDY",
@@ -2172,7 +2169,7 @@
    "price": 312.18,
    "currency": "USD",
    "ret_1m": 5.42,
-   "dollar_volume_m": 127.5
+   "dollar_volume_m": 127.6
   },
   {
    "symbol": "PFG",
@@ -2196,7 +2193,7 @@
    "price": 201.15,
    "currency": "USD",
    "ret_1m": 18.39,
-   "dollar_volume_m": 1667.0
+   "dollar_volume_m": 1676.3
   },
   {
    "symbol": "BNY",
@@ -2220,7 +2217,7 @@
    "price": 376.57,
    "currency": "USD",
    "ret_1m": 6.4,
-   "dollar_volume_m": 247.7
+   "dollar_volume_m": 247.8
   },
   {
    "symbol": "MG.TO",
@@ -2244,7 +2241,7 @@
    "price": 245.87,
    "currency": "USD",
    "ret_1m": -3.56,
-   "dollar_volume_m": 172.5
+   "dollar_volume_m": 172.6
   },
   {
    "symbol": "BDX",
@@ -2316,7 +2313,7 @@
    "price": 1001.37,
    "currency": "USD",
    "ret_1m": 2.88,
-   "dollar_volume_m": 874.0
+   "dollar_volume_m": 875.2
   },
   {
    "symbol": "CP.TO",
@@ -2328,7 +2325,7 @@
    "price": 136.86,
    "currency": "CAD",
    "ret_1m": 3.93,
-   "dollar_volume_m": 193.8
+   "dollar_volume_m": 194.0
   },
   {
    "symbol": "MO",
@@ -2340,7 +2337,7 @@
    "price": 77.13,
    "currency": "USD",
    "ret_1m": 0.25,
-   "dollar_volume_m": 552.9
+   "dollar_volume_m": 553.3
   },
   {
    "symbol": "CHD",
@@ -2352,7 +2349,7 @@
    "price": 113.48,
    "currency": "USD",
    "ret_1m": 3.96,
-   "dollar_volume_m": 224.7
+   "dollar_volume_m": 225.2
   },
   {
    "symbol": "UNP",
@@ -2376,7 +2373,7 @@
    "price": 66.45,
    "currency": "USD",
    "ret_1m": 5.13,
-   "dollar_volume_m": 123.3
+   "dollar_volume_m": 123.9
   },
   {
    "symbol": "ZBRA",
@@ -2424,7 +2421,7 @@
    "price": 264.38,
    "currency": "USD",
    "ret_1m": -0.67,
-   "dollar_volume_m": 2297.5
+   "dollar_volume_m": 2297.7
   },
   {
    "symbol": "DD",
@@ -2436,7 +2433,7 @@
    "price": 160.27,
    "currency": "USD",
    "ret_1m": 4.44,
-   "dollar_volume_m": 212.1
+   "dollar_volume_m": 214.6
   },
   {
    "symbol": "HLT",
@@ -2448,7 +2445,7 @@
    "price": 368.93,
    "currency": "USD",
    "ret_1m": 1.4,
-   "dollar_volume_m": 628.6
+   "dollar_volume_m": 628.8
   },
   {
    "symbol": "FAST",
@@ -2472,7 +2469,7 @@
    "price": 63.13,
    "currency": "USD",
    "ret_1m": 2.3,
-   "dollar_volume_m": 652.6
+   "dollar_volume_m": 653.9
   },
   {
    "symbol": "MAS",
@@ -2508,7 +2505,7 @@
    "price": 430.33,
    "currency": "USD",
    "ret_1m": 2.36,
-   "dollar_volume_m": 3048.6
+   "dollar_volume_m": 3048.9
   },
   {
    "symbol": "ABBV",
@@ -2520,14 +2517,14 @@
    "price": 285.6,
    "currency": "USD",
    "ret_1m": -0.14,
-   "dollar_volume_m": 1619.9
+   "dollar_volume_m": 1620.9
   },
   {
    "symbol": "SJM",
    "name": "The J. M. Smucker Company",
    "momentum_12_1": 26.72,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 132.58,
    "currency": "USD",
@@ -2551,12 +2548,12 @@
    "name": "Block, Inc.",
    "momentum_12_1": 26.43,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 78.12,
    "currency": "USD",
    "ret_1m": 2.79,
-   "dollar_volume_m": 539.3
+   "dollar_volume_m": 539.4
   },
   {
    "symbol": "PPL.TO",
@@ -2568,7 +2565,7 @@
    "price": 73.73,
    "currency": "CAD",
    "ret_1m": 8.41,
-   "dollar_volume_m": 190.9
+   "dollar_volume_m": 191.0
   },
   {
    "symbol": "MNST",
@@ -2592,7 +2589,7 @@
    "price": 267.48,
    "currency": "USD",
    "ret_1m": -11.78,
-   "dollar_volume_m": 425.9
+   "dollar_volume_m": 426.4
   },
   {
    "symbol": "EMR",
@@ -2616,7 +2613,7 @@
    "price": 243.09,
    "currency": "USD",
    "ret_1m": -2.21,
-   "dollar_volume_m": 365.1
+   "dollar_volume_m": 365.2
   },
   {
    "symbol": "OKE",
@@ -2628,7 +2625,7 @@
    "price": 90.63,
    "currency": "USD",
    "ret_1m": -1.42,
-   "dollar_volume_m": 257.9
+   "dollar_volume_m": 258.9
   },
   {
    "symbol": "FTV",
@@ -2677,7 +2674,7 @@
    "price": 262.86,
    "currency": "USD",
    "ret_1m": 0.52,
-   "dollar_volume_m": 443.2
+   "dollar_volume_m": 443.3
   },
   {
    "symbol": "LIN",
@@ -2689,7 +2686,7 @@
    "price": 528.14,
    "currency": "USD",
    "ret_1m": 3.24,
-   "dollar_volume_m": 1156.5
+   "dollar_volume_m": 1161.9
   },
   {
    "symbol": "SWKS",
@@ -2749,14 +2746,14 @@
    "price": 326.59,
    "currency": "USD",
    "ret_1m": 4.05,
-   "dollar_volume_m": 327.8
+   "dollar_volume_m": 327.9
   },
   {
    "symbol": "KDP",
    "name": "Keurig Dr Pepper Inc.",
    "momentum_12_1": 23.5,
    "sources": [
-    "listed_us"
+    "screens"
    ],
    "price": 34.99,
    "currency": "USD",
@@ -2773,7 +2770,7 @@
    "price": 268.23,
    "currency": "USD",
    "ret_1m": 6.04,
-   "dollar_volume_m": 521.4
+   "dollar_volume_m": 523.2
   },
   {
    "symbol": "KIM",
@@ -2821,7 +2818,7 @@
    "price": 47.13,
    "currency": "USD",
    "ret_1m": 8.47,
-   "dollar_volume_m": 209.8
+   "dollar_volume_m": 210.3
   },
   {
    "symbol": "VRTX",
@@ -2833,7 +2830,7 @@
    "price": 532.75,
    "currency": "USD",
    "ret_1m": 0.37,
-   "dollar_volume_m": 800.7
+   "dollar_volume_m": 801.5
   },
   {
    "symbol": "KMI",
@@ -2845,14 +2842,14 @@
    "price": 33.11,
    "currency": "USD",
    "ret_1m": 0.73,
-   "dollar_volume_m": 413.2
+   "dollar_volume_m": 414.4
   },
   {
    "symbol": "PSA",
    "name": "Public Storage",
    "momentum_12_1": 22.05,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 334.96,
    "currency": "USD",
@@ -2905,7 +2902,7 @@
    "price": 323.63,
    "currency": "USD",
    "ret_1m": 3.41,
-   "dollar_volume_m": 307.8
+   "dollar_volume_m": 308.5
   },
   {
    "symbol": "PNW",
@@ -2929,7 +2926,7 @@
    "price": 225.55,
    "currency": "CAD",
    "ret_1m": 7.69,
-   "dollar_volume_m": 50.1
+   "dollar_volume_m": 50.3
   },
   {
    "symbol": "CTAS",
@@ -2953,7 +2950,7 @@
    "price": 98.46,
    "currency": "USD",
    "ret_1m": 2.97,
-   "dollar_volume_m": 532.1
+   "dollar_volume_m": 532.2
   },
   {
    "symbol": "PPG",
@@ -2965,7 +2962,7 @@
    "price": 124.41,
    "currency": "USD",
    "ret_1m": 2.61,
-   "dollar_volume_m": 177.9
+   "dollar_volume_m": 178.2
   },
   {
    "symbol": "NDAQ",
@@ -2989,7 +2986,7 @@
    "price": 205.49,
    "currency": "USD",
    "ret_1m": 0.82,
-   "dollar_volume_m": 860.7
+   "dollar_volume_m": 860.8
   },
   {
    "symbol": "ED",
@@ -3013,7 +3010,7 @@
    "price": 1054.86,
    "currency": "USD",
    "ret_1m": 5.53,
-   "dollar_volume_m": 769.0
+   "dollar_volume_m": 773.5
   },
   {
    "symbol": "WMB",
@@ -3025,7 +3022,7 @@
    "price": 73.83,
    "currency": "USD",
    "ret_1m": 1.88,
-   "dollar_volume_m": 541.6
+   "dollar_volume_m": 543.9
   },
   {
    "symbol": "TMO",
@@ -3037,7 +3034,7 @@
    "price": 694.51,
    "currency": "USD",
    "ret_1m": -0.55,
-   "dollar_volume_m": 1332.8
+   "dollar_volume_m": 1333.1
   },
   {
    "symbol": "CCL-B.TO",
@@ -3049,14 +3046,14 @@
    "price": 103.86,
    "currency": "CAD",
    "ret_1m": 3.42,
-   "dollar_volume_m": 60.2
+   "dollar_volume_m": 60.3
   },
   {
    "symbol": "GM",
    "name": "General Motors Company",
    "momentum_12_1": 19.92,
    "sources": [
-    "screens"
+    "listed_us"
    ],
    "price": 81.58,
    "currency": "USD",
@@ -3109,7 +3106,7 @@
    "price": 374.67,
    "currency": "CAD",
    "ret_1m": 10.7,
-   "dollar_volume_m": 139.1
+   "dollar_volume_m": 139.2
   },
   {
    "symbol": "APH",
@@ -3121,7 +3118,7 @@
    "price": 82.08,
    "currency": "USD",
    "ret_1m": -2.51,
-   "dollar_volume_m": 1216.5
+   "dollar_volume_m": 1216.6
   },
   {
    "symbol": "WELL",
@@ -3140,12 +3137,12 @@
    "name": "Dollar General Corporation",
    "momentum_12_1": 18.62,
    "sources": [
-    "screens"
+    "listed_us"
    ],
    "price": 134.02,
    "currency": "USD",
    "ret_1m": 2.68,
-   "dollar_volume_m": 339.7
+   "dollar_volume_m": 339.9
   },
   {
    "symbol": "MA",
@@ -3164,12 +3161,12 @@
    "name": "Jacobs Solutions Inc.",
    "momentum_12_1": 18.39,
    "sources": [
-    "news"
+    "listed_us"
    ],
    "price": 154.18,
    "currency": "USD",
    "ret_1m": -3.55,
-   "dollar_volume_m": 148.2
+   "dollar_volume_m": 148.3
   },
   {
    "symbol": "RCL",
@@ -3193,7 +3190,7 @@
    "price": 181.73,
    "currency": "USD",
    "ret_1m": 3.57,
-   "dollar_volume_m": 370.1
+   "dollar_volume_m": 371.5
   },
   {
    "symbol": "EXR",
@@ -3205,7 +3202,7 @@
    "price": 160.64,
    "currency": "USD",
    "ret_1m": 2.82,
-   "dollar_volume_m": 203.8
+   "dollar_volume_m": 205.0
   },
   {
    "symbol": "FTS.TO",
@@ -3229,7 +3226,7 @@
    "price": 1697.7,
    "currency": "USD",
    "ret_1m": -0.02,
-   "dollar_volume_m": 285.6
+   "dollar_volume_m": 286.1
   },
   {
    "symbol": "ETR",
@@ -3260,7 +3257,7 @@
    "name": "MSCI Inc.",
    "momentum_12_1": 16.9,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 656.21,
    "currency": "USD",
@@ -3289,7 +3286,7 @@
    "price": 22.35,
    "currency": "CAD",
    "ret_1m": 3.38,
-   "dollar_volume_m": 23.5
+   "dollar_volume_m": 23.6
   },
   {
    "symbol": "WN.TO",
@@ -3301,7 +3298,7 @@
    "price": 117.06,
    "currency": "CAD",
    "ret_1m": 4.99,
-   "dollar_volume_m": 40.8
+   "dollar_volume_m": 41.0
   },
   {
    "symbol": "IVZ",
@@ -3349,7 +3346,7 @@
    "price": 66.46,
    "currency": "USD",
    "ret_1m": 2.06,
-   "dollar_volume_m": 562.8
+   "dollar_volume_m": 563.0
   },
   {
    "symbol": "ACGL",
@@ -3361,7 +3358,7 @@
    "price": 104.36,
    "currency": "USD",
    "ret_1m": -3.18,
-   "dollar_volume_m": 188.2
+   "dollar_volume_m": 188.4
   },
   {
    "symbol": "FFH.TO",
@@ -3373,7 +3370,7 @@
    "price": 2767.83,
    "currency": "CAD",
    "ret_1m": 0.48,
-   "dollar_volume_m": 158.2
+   "dollar_volume_m": 159.3
   },
   {
    "symbol": "AAPL",
@@ -3387,7 +3384,7 @@
    "price": 346.85,
    "currency": "USD",
    "ret_1m": 4.5,
-   "dollar_volume_m": 15589.4
+   "dollar_volume_m": 15600.2
   },
   {
    "symbol": "INCY",
@@ -3412,7 +3409,7 @@
    "price": 636.45,
    "currency": "USD",
    "ret_1m": 0.25,
-   "dollar_volume_m": 308.6
+   "dollar_volume_m": 309.1
   },
   {
    "symbol": "ITW",
@@ -3424,7 +3421,7 @@
    "price": 285.65,
    "currency": "USD",
    "ret_1m": -0.35,
-   "dollar_volume_m": 316.6
+   "dollar_volume_m": 316.9
   },
   {
    "symbol": "WAT",
@@ -3448,7 +3445,7 @@
    "price": 192.74,
    "currency": "USD",
    "ret_1m": 1.79,
-   "dollar_volume_m": 147.9
+   "dollar_volume_m": 148.7
   },
   {
    "symbol": "HSIC",
@@ -3544,7 +3541,7 @@
    "price": 247.2,
    "currency": "USD",
    "ret_1m": 1.78,
-   "dollar_volume_m": 371.9
+   "dollar_volume_m": 373.0
   },
   {
    "symbol": "L.TO",
@@ -3556,7 +3553,7 @@
    "price": 70.99,
    "currency": "CAD",
    "ret_1m": 0.8,
-   "dollar_volume_m": 90.1
+   "dollar_volume_m": 90.7
   },
   {
    "symbol": "AFL",
@@ -3568,7 +3565,7 @@
    "price": 123.51,
    "currency": "USD",
    "ret_1m": -0.43,
-   "dollar_volume_m": 234.3
+   "dollar_volume_m": 234.7
   },
   {
    "symbol": "DOV",
@@ -3592,7 +3589,7 @@
    "price": 83.3,
    "currency": "CAD",
    "ret_1m": -1.65,
-   "dollar_volume_m": 139.8
+   "dollar_volume_m": 139.9
   },
   {
    "symbol": "GEN",
@@ -3628,7 +3625,7 @@
    "price": 186.57,
    "currency": "USD",
    "ret_1m": 1.21,
-   "dollar_volume_m": 107.5
+   "dollar_volume_m": 107.6
   },
   {
    "symbol": "ECL",
@@ -3664,7 +3661,7 @@
    "price": 104.96,
    "currency": "USD",
    "ret_1m": 10.26,
-   "dollar_volume_m": 449.2
+   "dollar_volume_m": 449.5
   },
   {
    "symbol": "AWK",
@@ -3688,7 +3685,7 @@
    "price": 287.73,
    "currency": "USD",
    "ret_1m": 5.22,
-   "dollar_volume_m": 435.8
+   "dollar_volume_m": 436.2
   },
   {
    "symbol": "BLK",
@@ -3700,7 +3697,7 @@
    "price": 1158.36,
    "currency": "USD",
    "ret_1m": -0.25,
-   "dollar_volume_m": 749.7
+   "dollar_volume_m": 750.8
   },
   {
    "symbol": "AMCR",
@@ -3724,7 +3721,7 @@
    "price": 222.34,
    "currency": "CAD",
    "ret_1m": 1.06,
-   "dollar_volume_m": 125.2
+   "dollar_volume_m": 125.4
   },
   {
    "symbol": "GD",
@@ -3760,7 +3757,7 @@
    "price": 175.15,
    "currency": "USD",
    "ret_1m": 8.08,
-   "dollar_volume_m": 1612.0
+   "dollar_volume_m": 1622.8
   },
   {
    "symbol": "WMT",
@@ -3772,7 +3769,7 @@
    "price": 126.04,
    "currency": "USD",
    "ret_1m": 0.95,
-   "dollar_volume_m": 3234.5
+   "dollar_volume_m": 3236.6
   },
   {
    "symbol": "MRSH",
@@ -3803,12 +3800,12 @@
    "name": "GE Aerospace",
    "momentum_12_1": 10.84,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 339.54,
    "currency": "USD",
    "ret_1m": 5.88,
-   "dollar_volume_m": 1339.9
+   "dollar_volume_m": 1348.6
   },
   {
    "symbol": "RL",
@@ -3844,19 +3841,20 @@
    "price": 237.32,
    "currency": "USD",
    "ret_1m": 5.92,
-   "dollar_volume_m": 626.5
+   "dollar_volume_m": 626.6
   },
   {
    "symbol": "COST",
    "name": "Costco Wholesale Corporation",
    "momentum_12_1": 10.54,
    "sources": [
-    "listed_us"
+    "trending",
+    "reddit"
    ],
    "price": 1095.26,
    "currency": "USD",
    "ret_1m": 7.46,
-   "dollar_volume_m": 2911.9
+   "dollar_volume_m": 2914.5
   },
   {
    "symbol": "AMP",
@@ -3880,7 +3878,7 @@
    "price": 254.11,
    "currency": "CAD",
    "ret_1m": -5.09,
-   "dollar_volume_m": 118.9
+   "dollar_volume_m": 119.0
   },
   {
    "symbol": "PRU",
@@ -3940,7 +3938,7 @@
    "price": 196.6,
    "currency": "USD",
    "ret_1m": 1.31,
-   "dollar_volume_m": 314.2
+   "dollar_volume_m": 314.8
   },
   {
    "symbol": "BRK-B",
@@ -3952,7 +3950,7 @@
    "price": 574.46,
    "currency": "USD",
    "ret_1m": 3.12,
-   "dollar_volume_m": 2983.7
+   "dollar_volume_m": 2987.1
   },
   {
    "symbol": "QSR.TO",
@@ -3964,7 +3962,7 @@
    "price": 113.86,
    "currency": "CAD",
    "ret_1m": 3.98,
-   "dollar_volume_m": 93.4
+   "dollar_volume_m": 93.5
   },
   {
    "symbol": "CME",
@@ -3983,7 +3981,7 @@
    "name": "Waste Management, Inc.",
    "momentum_12_1": 9.39,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 242.12,
    "currency": "USD",
@@ -4000,7 +3998,7 @@
    "price": 129.95,
    "currency": "USD",
    "ret_1m": 13.81,
-   "dollar_volume_m": 1474.8
+   "dollar_volume_m": 1478.0
   },
   {
    "symbol": "AEP",
@@ -4048,7 +4046,7 @@
    "price": 20.55,
    "currency": "USD",
    "ret_1m": 5.06,
-   "dollar_volume_m": 121.3
+   "dollar_volume_m": 122.1
   },
   {
    "symbol": "LNT",
@@ -4060,7 +4058,7 @@
    "price": 73.86,
    "currency": "USD",
    "ret_1m": 2.41,
-   "dollar_volume_m": 192.3
+   "dollar_volume_m": 193.2
   },
   {
    "symbol": "AVY",
@@ -4086,7 +4084,7 @@
    "price": 258.78,
    "currency": "USD",
    "ret_1m": 3.23,
-   "dollar_volume_m": 12283.0
+   "dollar_volume_m": 12288.1
   },
   {
    "symbol": "IR",
@@ -4153,6 +4151,7 @@
    "name": "Microsoft Corporation",
    "momentum_12_1": 6.32,
    "sources": [
+    "trending",
     "screens",
     "fool",
     "reddit"
@@ -4160,7 +4159,7 @@
    "price": 467.11,
    "currency": "USD",
    "ret_1m": -10.34,
-   "dollar_volume_m": 14221.9
+   "dollar_volume_m": 14224.2
   },
   {
    "symbol": "SAP.TO",
@@ -4172,7 +4171,7 @@
    "price": 44.63,
    "currency": "CAD",
    "ret_1m": 7.34,
-   "dollar_volume_m": 52.7
+   "dollar_volume_m": 52.8
   },
   {
    "symbol": "EMA.TO",
@@ -4184,7 +4183,7 @@
    "price": 74.24,
    "currency": "CAD",
    "ret_1m": 3.73,
-   "dollar_volume_m": 127.3
+   "dollar_volume_m": 127.4
   },
   {
    "symbol": "EL",
@@ -4215,7 +4214,7 @@
    "name": "The Southern Company",
    "momentum_12_1": 5.29,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 96.15,
    "currency": "USD",
@@ -4244,7 +4243,7 @@
    "price": 79.56,
    "currency": "USD",
    "ret_1m": -1.2,
-   "dollar_volume_m": 271.3
+   "dollar_volume_m": 271.4
   },
   {
    "symbol": "PAYX",
@@ -4268,7 +4267,7 @@
    "price": 3180.35,
    "currency": "CAD",
    "ret_1m": -8.24,
-   "dollar_volume_m": 231.3
+   "dollar_volume_m": 232.1
   },
   {
    "symbol": "ES",
@@ -4280,7 +4279,7 @@
    "price": 71.87,
    "currency": "USD",
    "ret_1m": 4.11,
-   "dollar_volume_m": 223.1
+   "dollar_volume_m": 223.2
   },
   {
    "symbol": "CDW",
@@ -4340,7 +4339,7 @@
    "price": 79.06,
    "currency": "CAD",
    "ret_1m": 4.58,
-   "dollar_volume_m": 158.4
+   "dollar_volume_m": 158.5
   },
   {
    "symbol": "MCO",
@@ -4364,7 +4363,7 @@
    "price": 190.97,
    "currency": "USD",
    "ret_1m": 7.86,
-   "dollar_volume_m": 651.3
+   "dollar_volume_m": 652.7
   },
   {
    "symbol": "WRB",
@@ -4401,7 +4400,7 @@
    "price": 181.77,
    "currency": "USD",
    "ret_1m": 3.63,
-   "dollar_volume_m": 3680.6
+   "dollar_volume_m": 3681.6
   },
   {
    "symbol": "UAL",
@@ -4425,7 +4424,7 @@
    "price": 276.37,
    "currency": "CAD",
    "ret_1m": -2.0,
-   "dollar_volume_m": 124.7
+   "dollar_volume_m": 124.8
   },
   {
    "symbol": "CAE.TO",
@@ -4473,7 +4472,7 @@
    "price": 67.13,
    "currency": "USD",
    "ret_1m": 0.04,
-   "dollar_volume_m": 604.8
+   "dollar_volume_m": 607.6
   },
   {
    "symbol": "EXC",
@@ -4485,7 +4484,7 @@
    "price": 46.26,
    "currency": "USD",
    "ret_1m": 1.67,
-   "dollar_volume_m": 369.8
+   "dollar_volume_m": 370.2
   },
   {
    "symbol": "SHW",
@@ -4497,7 +4496,7 @@
    "price": 360.52,
    "currency": "USD",
    "ret_1m": 5.76,
-   "dollar_volume_m": 728.1
+   "dollar_volume_m": 728.9
   },
   {
    "symbol": "FOX",
@@ -4509,7 +4508,7 @@
    "price": 60.14,
    "currency": "USD",
    "ret_1m": 0.86,
-   "dollar_volume_m": 64.4
+   "dollar_volume_m": 64.5
   },
   {
    "symbol": "NOC",
@@ -4605,7 +4604,7 @@
    "price": 65.44,
    "currency": "USD",
    "ret_1m": 5.48,
-   "dollar_volume_m": 372.0
+   "dollar_volume_m": 372.4
   },
   {
    "symbol": "TOU.TO",
@@ -4629,7 +4628,7 @@
    "price": 87.44,
    "currency": "USD",
    "ret_1m": 3.69,
-   "dollar_volume_m": 974.1
+   "dollar_volume_m": 974.6
   },
   {
    "symbol": "KR",
@@ -4677,7 +4676,7 @@
    "price": 62.68,
    "currency": "USD",
    "ret_1m": 10.04,
-   "dollar_volume_m": 279.5
+   "dollar_volume_m": 281.4
   },
   {
    "symbol": "SOLV",
@@ -4689,7 +4688,7 @@
    "price": 85.5,
    "currency": "USD",
    "ret_1m": 0.87,
-   "dollar_volume_m": 97.6
+   "dollar_volume_m": 97.7
   },
   {
    "symbol": "UDR",
@@ -4701,7 +4700,7 @@
    "price": 37.07,
    "currency": "USD",
    "ret_1m": 3.17,
-   "dollar_volume_m": 134.3
+   "dollar_volume_m": 134.5
   },
   {
    "symbol": "KHC",
@@ -4744,7 +4743,7 @@
    "name": "Kimberly-Clark Corporation",
    "momentum_12_1": -2.33,
    "sources": [
-    "listed_us"
+    "trending"
    ],
    "price": 109.56,
    "currency": "USD",
@@ -4761,7 +4760,7 @@
    "price": 249.7,
    "currency": "USD",
    "ret_1m": -1.91,
-   "dollar_volume_m": 1105.9
+   "dollar_volume_m": 1108.4
   },
   {
    "symbol": "CMG",
@@ -4773,7 +4772,7 @@
    "price": 38.6,
    "currency": "USD",
    "ret_1m": 16.06,
-   "dollar_volume_m": 511.9
+   "dollar_volume_m": 512.0
   },
   {
    "symbol": "COR",
@@ -4797,7 +4796,7 @@
    "price": 201.0,
    "currency": "CAD",
    "ret_1m": -5.51,
-   "dollar_volume_m": 347.4
+   "dollar_volume_m": 347.8
   },
   {
    "symbol": "MDT",
@@ -4809,14 +4808,14 @@
    "price": 92.97,
    "currency": "USD",
    "ret_1m": -5.98,
-   "dollar_volume_m": 827.3
+   "dollar_volume_m": 828.7
   },
   {
    "symbol": "BF-B",
    "name": "Brown-Forman Corporation",
    "momentum_12_1": -3.15,
    "sources": [
-    "screens"
+    "listed_us"
    ],
    "price": 29.61,
    "currency": "USD",
@@ -4871,7 +4870,7 @@
    "price": 627.51,
    "currency": "USD",
    "ret_1m": 1.04,
-   "dollar_volume_m": 9605.5
+   "dollar_volume_m": 9608.2
   },
   {
    "symbol": "FERG",
@@ -4931,7 +4930,7 @@
    "price": 354.87,
    "currency": "USD",
    "ret_1m": 6.36,
-   "dollar_volume_m": 1831.6
+   "dollar_volume_m": 1837.8
   },
   {
    "symbol": "AQN.TO",
@@ -4955,19 +4954,19 @@
    "price": 172.65,
    "currency": "USD",
    "ret_1m": 6.8,
-   "dollar_volume_m": 141.0
+   "dollar_volume_m": 141.2
   },
   {
    "symbol": "CVNA",
    "name": "Carvana Co.",
    "momentum_12_1": -6.74,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 71.04,
    "currency": "USD",
    "ret_1m": -0.34,
-   "dollar_volume_m": 586.8
+   "dollar_volume_m": 590.3
   },
   {
    "symbol": "BN.TO",
@@ -4979,7 +4978,7 @@
    "price": 62.99,
    "currency": "CAD",
    "ret_1m": 4.67,
-   "dollar_volume_m": 185.4
+   "dollar_volume_m": 185.5
   },
   {
    "symbol": "WDAY",
@@ -4998,6 +4997,7 @@
    "name": "Tesla, Inc.",
    "momentum_12_1": -7.16,
    "sources": [
+    "trending",
     "screens",
     "fool",
     "reddit"
@@ -5005,7 +5005,7 @@
    "price": 424.76,
    "currency": "USD",
    "ret_1m": 6.59,
-   "dollar_volume_m": 13166.6
+   "dollar_volume_m": 13184.2
   },
   {
    "symbol": "GIB-A.TO",
@@ -5017,7 +5017,7 @@
    "price": 120.44,
    "currency": "CAD",
    "ret_1m": 4.75,
-   "dollar_volume_m": 79.9
+   "dollar_volume_m": 80.0
   },
   {
    "symbol": "PYPL",
@@ -5077,7 +5077,7 @@
    "price": 147.1,
    "currency": "USD",
    "ret_1m": 1.29,
-   "dollar_volume_m": 385.0
+   "dollar_volume_m": 385.1
   },
   {
    "symbol": "ERIE",
@@ -5125,7 +5125,7 @@
    "price": 177.07,
    "currency": "USD",
    "ret_1m": -5.67,
-   "dollar_volume_m": 219.4
+   "dollar_volume_m": 219.5
   },
   {
    "symbol": "TDG",
@@ -5185,7 +5185,7 @@
    "price": 255.99,
    "currency": "USD",
    "ret_1m": 10.65,
-   "dollar_volume_m": 225.1
+   "dollar_volume_m": 225.2
   },
   {
    "symbol": "BRO",
@@ -5209,7 +5209,7 @@
    "price": 111.99,
    "currency": "USD",
    "ret_1m": 19.39,
-   "dollar_volume_m": 344.2
+   "dollar_volume_m": 344.3
   },
   {
    "symbol": "GDDY",
@@ -5269,7 +5269,7 @@
    "price": 418.0,
    "currency": "USD",
    "ret_1m": 3.4,
-   "dollar_volume_m": 262.4
+   "dollar_volume_m": 262.5
   },
   {
    "symbol": "MCD",
@@ -5281,7 +5281,7 @@
    "price": 281.0,
    "currency": "USD",
    "ret_1m": 6.83,
-   "dollar_volume_m": 1393.9
+   "dollar_volume_m": 1400.7
   },
   {
    "symbol": "BXP",
@@ -5300,12 +5300,13 @@
    "name": "Abbott Laboratories",
    "momentum_12_1": -13.4,
    "sources": [
+    "trending",
     "screens"
    ],
    "price": 102.11,
    "currency": "USD",
    "ret_1m": -6.66,
-   "dollar_volume_m": 817.1
+   "dollar_volume_m": 817.4
   },
   {
    "symbol": "APO",
@@ -5317,7 +5318,7 @@
    "price": 124.28,
    "currency": "USD",
    "ret_1m": 9.45,
-   "dollar_volume_m": 413.8
+   "dollar_volume_m": 413.9
   },
   {
    "symbol": "STN.TO",
@@ -5336,14 +5337,13 @@
    "name": "International Business Machines Corporation",
    "momentum_12_1": -17.14,
    "sources": [
-    "trending",
     "screens",
     "reddit"
    ],
    "price": 274.67,
    "currency": "USD",
    "ret_1m": 9.85,
-   "dollar_volume_m": 1196.9
+   "dollar_volume_m": 1199.1
   },
   {
    "symbol": "CTSH",
@@ -5379,7 +5379,7 @@
    "price": 237.1,
    "currency": "USD",
    "ret_1m": -6.03,
-   "dollar_volume_m": 524.5
+   "dollar_volume_m": 525.7
   },
   {
    "symbol": "BR",
@@ -5391,7 +5391,7 @@
    "price": 178.93,
    "currency": "USD",
    "ret_1m": -2.63,
-   "dollar_volume_m": 215.7
+   "dollar_volume_m": 217.6
   },
   {
    "symbol": "ARES",
@@ -5463,7 +5463,7 @@
    "price": 140.83,
    "currency": "USD",
    "ret_1m": 4.54,
-   "dollar_volume_m": 129.3
+   "dollar_volume_m": 129.4
   },
   {
    "symbol": "TSCO",
