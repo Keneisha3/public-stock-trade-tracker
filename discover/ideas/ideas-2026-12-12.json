@@ -1,0 +1,4597 @@
+{
+ "date": "2026-12-12",
+ "deep": true,
+ "candidates": 9602,
+ "passed": 1133,
+ "no_data": 29,
+ "ideas": [
+  {
+   "symbol": "MRNA",
+   "name": "Moderna, Inc.",
+   "momentum_12_1": 756.66,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 235.11,
+   "currency": "USD",
+   "ret_1m": -5.46,
+   "dollar_volume_m": 2066.3
+  },
+  {
+   "symbol": "AGL",
+   "name": "agilon health, inc.",
+   "momentum_12_1": 581.39,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 105.4,
+   "currency": "USD",
+   "ret_1m": -8.2,
+   "dollar_volume_m": 23.8
+  },
+  {
+   "symbol": "CLYM",
+   "name": "Climb Bio, Inc.",
+   "momentum_12_1": 488.97,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 11.78,
+   "currency": "USD",
+   "ret_1m": -3.84,
+   "dollar_volume_m": 7.9
+  },
+  {
+   "symbol": "ERAS",
+   "name": "Erasca, Inc.",
+   "momentum_12_1": 415.33,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 18.09,
+   "currency": "USD",
+   "ret_1m": 7.68,
+   "dollar_volume_m": 105.7
+  },
+  {
+   "symbol": "RCEL",
+   "name": "AVITA Medical, Inc.",
+   "momentum_12_1": 394.28,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 17.07,
+   "currency": "USD",
+   "ret_1m": -1.33,
+   "dollar_volume_m": 10.9
+  },
+  {
+   "symbol": "KOD",
+   "name": "Kodiak Sciences Inc.",
+   "momentum_12_1": 345.21,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 118.65,
+   "currency": "USD",
+   "ret_1m": 8.51,
+   "dollar_volume_m": 86.4
+  },
+  {
+   "symbol": "SLS",
+   "name": "SELLAS Life Sciences Group, Inc.",
+   "momentum_12_1": 329.6,
+   "sources": [
+    "trending"
+   ],
+   "price": 16.56,
+   "currency": "USD",
+   "ret_1m": 96.67,
+   "dollar_volume_m": 295.9
+  },
+  {
+   "symbol": "ETON",
+   "name": "Eton Pharmaceuticals, Inc.",
+   "momentum_12_1": 316.83,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 61.85,
+   "currency": "USD",
+   "ret_1m": -9.58,
+   "dollar_volume_m": 46.1
+  },
+  {
+   "symbol": "CDNA",
+   "name": "CareDx, Inc.",
+   "momentum_12_1": 315.19,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 81.17,
+   "currency": "USD",
+   "ret_1m": 0.0,
+   "dollar_volume_m": 88.0
+  },
+  {
+   "symbol": "SLVD.TO",
+   "name": "BetaPro Silver -2x Daily Bear ETF",
+   "momentum_12_1": 303.31,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 59.99,
+   "currency": "CAD",
+   "ret_1m": 22.93,
+   "dollar_volume_m": 5.7
+  },
+  {
+   "symbol": "PLSE",
+   "name": "Pulse Biosciences, Inc.",
+   "momentum_12_1": 301.27,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 49.88,
+   "currency": "USD",
+   "ret_1m": -12.46,
+   "dollar_volume_m": 17.3
+  },
+  {
+   "symbol": "QQD.TO",
+   "name": "BetaPro NASDAQ-100 -2x Daily Bear ETF",
+   "momentum_12_1": 286.23,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 27.54,
+   "currency": "CAD",
+   "ret_1m": 11.59,
+   "dollar_volume_m": 13.8
+  },
+  {
+   "symbol": "HND.TO",
+   "name": "BetaPro Natural Gas Inverse Leveraged Daily Bear ETF",
+   "momentum_12_1": 264.22,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 19.21,
+   "currency": "CAD",
+   "ret_1m": -15.34,
+   "dollar_volume_m": 28.2
+  },
+  {
+   "symbol": "ATEX",
+   "name": "Anterix Inc.",
+   "momentum_12_1": 254.15,
+   "sources": [
+    "screens"
+   ],
+   "price": 103.18,
+   "currency": "USD",
+   "ret_1m": 34.82,
+   "dollar_volume_m": 31.6
+  },
+  {
+   "symbol": "TXG",
+   "name": "10x Genomics, Inc.",
+   "momentum_12_1": 253.97,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 59.96,
+   "currency": "USD",
+   "ret_1m": -3.37,
+   "dollar_volume_m": 133.8
+  },
+  {
+   "symbol": "ORKA",
+   "name": "Oruka Therapeutics, Inc.",
+   "momentum_12_1": 241.3,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 94.07,
+   "currency": "USD",
+   "ret_1m": -12.22,
+   "dollar_volume_m": 114.6
+  },
+  {
+   "symbol": "SOIL.TO",
+   "name": "Saturn Oil & Gas Inc.",
+   "momentum_12_1": 223.7,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 7.51,
+   "currency": "CAD",
+   "ret_1m": -12.78,
+   "dollar_volume_m": 7.8
+  },
+  {
+   "symbol": "ABCL",
+   "name": "AbCellera Biologics Inc.",
+   "momentum_12_1": 216.99,
+   "sources": [
+    "screens"
+   ],
+   "price": 10.52,
+   "currency": "USD",
+   "ret_1m": -11.97,
+   "dollar_volume_m": 28.3
+  },
+  {
+   "symbol": "SLN",
+   "name": "Silence Therapeutics plc",
+   "momentum_12_1": 215.8,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 19.86,
+   "currency": "USD",
+   "ret_1m": 0.46,
+   "dollar_volume_m": 22.6
+  },
+  {
+   "symbol": "SYRE",
+   "name": "Spyre Therapeutics, Inc.",
+   "momentum_12_1": 208.18,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 100.12,
+   "currency": "USD",
+   "ret_1m": -6.27,
+   "dollar_volume_m": 97.7
+  },
+  {
+   "symbol": "FTG.TO",
+   "name": "Firan Technology Group Corporation",
+   "momentum_12_1": 207.83,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 35.09,
+   "currency": "CAD",
+   "ret_1m": 2.51,
+   "dollar_volume_m": 5.3
+  },
+  {
+   "symbol": "EVC",
+   "name": "Entravision Communications Corporation",
+   "momentum_12_1": 207.73,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 9.73,
+   "currency": "USD",
+   "ret_1m": -2.41,
+   "dollar_volume_m": 11.3
+  },
+  {
+   "symbol": "HOD.TO",
+   "name": "BetaPro Crude Oil Inverse Leveraged Daily Bear ETF",
+   "momentum_12_1": 185.85,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 19.75,
+   "currency": "CAD",
+   "ret_1m": 23.82,
+   "dollar_volume_m": 19.2
+  },
+  {
+   "symbol": "ACHC",
+   "name": "Acadia Healthcare Company, Inc.",
+   "momentum_12_1": 182.19,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 33.26,
+   "currency": "USD",
+   "ret_1m": -14.28,
+   "dollar_volume_m": 71.8
+  },
+  {
+   "symbol": "TNGX",
+   "name": "Tango Therapeutics, Inc.",
+   "momentum_12_1": 180.59,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 26.44,
+   "currency": "USD",
+   "ret_1m": 2.76,
+   "dollar_volume_m": 66.9
+  },
+  {
+   "symbol": "DRTS",
+   "name": "Alpha Tau Medical Ltd.",
+   "momentum_12_1": 177.08,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 12.38,
+   "currency": "USD",
+   "ret_1m": -11.7,
+   "dollar_volume_m": 7.6
+  },
+  {
+   "symbol": "LIND",
+   "name": "Lindblad Expeditions Holdings, Inc.",
+   "momentum_12_1": 174.09,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 40.37,
+   "currency": "USD",
+   "ret_1m": 15.61,
+   "dollar_volume_m": 110.4
+  },
+  {
+   "symbol": "BDT.TO",
+   "name": "Bird Construction Inc.",
+   "momentum_12_1": 168.2,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 77.65,
+   "currency": "CAD",
+   "ret_1m": 1.3,
+   "dollar_volume_m": 29.1
+  },
+  {
+   "symbol": "IBTA",
+   "name": "Ibotta, Inc.",
+   "momentum_12_1": 168.07,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 54.09,
+   "currency": "USD",
+   "ret_1m": -9.76,
+   "dollar_volume_m": 22.6
+  },
+  {
+   "symbol": "KRSA",
+   "name": "Korsana Biosciences, Inc.",
+   "momentum_12_1": 164.45,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 42.19,
+   "currency": "USD",
+   "ret_1m": 32.51,
+   "dollar_volume_m": 25.8
+  },
+  {
+   "symbol": "RLAY",
+   "name": "Relay Therapeutics, Inc.",
+   "momentum_12_1": 159.81,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 19.3,
+   "currency": "USD",
+   "ret_1m": -2.13,
+   "dollar_volume_m": 54.4
+  },
+  {
+   "symbol": "FOSL",
+   "name": "Fossil Group, Inc.",
+   "momentum_12_1": 158.28,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 9.81,
+   "currency": "USD",
+   "ret_1m": -1.6,
+   "dollar_volume_m": 11.2
+  },
+  {
+   "symbol": "ABSI",
+   "name": "Absci Corporation",
+   "momentum_12_1": 154.92,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 10.53,
+   "currency": "USD",
+   "ret_1m": 4.05,
+   "dollar_volume_m": 44.9
+  },
+  {
+   "symbol": "ELVN",
+   "name": "Enliven Therapeutics, Inc.",
+   "momentum_12_1": 153.78,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 49.13,
+   "currency": "USD",
+   "ret_1m": -4.02,
+   "dollar_volume_m": 45.1
+  },
+  {
+   "symbol": "IRDM",
+   "name": "Iridium Communications Inc.",
+   "momentum_12_1": 150.73,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 45.68,
+   "currency": "USD",
+   "ret_1m": -3.4,
+   "dollar_volume_m": 31.9
+  },
+  {
+   "symbol": "HNGE",
+   "name": "Hinge Health, Inc.",
+   "momentum_12_1": 144.96,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 115.06,
+   "currency": "USD",
+   "ret_1m": -5.47,
+   "dollar_volume_m": 161.9
+  },
+  {
+   "symbol": "RNG",
+   "name": "RingCentral, Inc.",
+   "momentum_12_1": 144.07,
+   "sources": [
+    "screens"
+   ],
+   "price": 67.86,
+   "currency": "USD",
+   "ret_1m": -9.64,
+   "dollar_volume_m": 98.5
+  },
+  {
+   "symbol": "TOP",
+   "name": "TOP Financial Group Limited",
+   "momentum_12_1": 143.51,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 17.56,
+   "currency": "USD",
+   "ret_1m": 20.19,
+   "dollar_volume_m": 12.8
+  },
+  {
+   "symbol": "CLDT",
+   "name": "Chatham Lodging Trust",
+   "momentum_12_1": 141.18,
+   "sources": [
+    "screens"
+   ],
+   "price": 15.7,
+   "currency": "USD",
+   "ret_1m": -4.27,
+   "dollar_volume_m": 8.6
+  },
+  {
+   "symbol": "AMLX",
+   "name": "Amylyx Pharmaceuticals, Inc.",
+   "momentum_12_1": 140.37,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 30.5,
+   "currency": "USD",
+   "ret_1m": -4.09,
+   "dollar_volume_m": 41.3
+  },
+  {
+   "symbol": "ECO",
+   "name": "Okeanis Eco Tankers Corp.",
+   "momentum_12_1": 139.73,
+   "sources": [
+    "screens"
+   ],
+   "price": 79.45,
+   "currency": "USD",
+   "ret_1m": -7.35,
+   "dollar_volume_m": 55.4
+  },
+  {
+   "symbol": "XERS",
+   "name": "Xeris Biopharma Holdings, Inc.",
+   "momentum_12_1": 138.04,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 18.2,
+   "currency": "USD",
+   "ret_1m": 10.17,
+   "dollar_volume_m": 47.8
+  },
+  {
+   "symbol": "AMN",
+   "name": "AMN Healthcare Services, Inc.",
+   "momentum_12_1": 137.31,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 31.38,
+   "currency": "USD",
+   "ret_1m": -17.2,
+   "dollar_volume_m": 23.3
+  },
+  {
+   "symbol": "AOUT",
+   "name": "American Outdoor Brands, Inc.",
+   "momentum_12_1": 136.95,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 16.34,
+   "currency": "USD",
+   "ret_1m": -14.23,
+   "dollar_volume_m": 5.1
+  },
+  {
+   "symbol": "CBRL",
+   "name": "Cracker Barrel Old Country Store, Inc.",
+   "momentum_12_1": 136.6,
+   "sources": [
+    "screens"
+   ],
+   "price": 67.65,
+   "currency": "USD",
+   "ret_1m": 2.3,
+   "dollar_volume_m": 64.7
+  },
+  {
+   "symbol": "KNSA",
+   "name": "Kiniksa Pharmaceuticals International, plc",
+   "momentum_12_1": 136.19,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 103.05,
+   "currency": "USD",
+   "ret_1m": 7.61,
+   "dollar_volume_m": 67.9
+  },
+  {
+   "symbol": "XNCR",
+   "name": "Xencor, Inc.",
+   "momentum_12_1": 132.92,
+   "sources": [
+    "screens"
+   ],
+   "price": 37.91,
+   "currency": "USD",
+   "ret_1m": -5.15,
+   "dollar_volume_m": 50.6
+  },
+  {
+   "symbol": "RVMD",
+   "name": "Revolution Medicines, Inc.",
+   "momentum_12_1": 132.01,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 178.87,
+   "currency": "USD",
+   "ret_1m": -1.01,
+   "dollar_volume_m": 441.2
+  },
+  {
+   "symbol": "GKOS",
+   "name": "Glaukos Corporation",
+   "momentum_12_1": 127.33,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 255.85,
+   "currency": "USD",
+   "ret_1m": 3.52,
+   "dollar_volume_m": 330.9
+  },
+  {
+   "symbol": "CAKE",
+   "name": "The Cheesecake Factory Incorporated",
+   "momentum_12_1": 124.28,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 97.73,
+   "currency": "USD",
+   "ret_1m": -10.89,
+   "dollar_volume_m": 151.1
+  },
+  {
+   "symbol": "TOT.TO",
+   "name": "Total Energy Services Inc.",
+   "momentum_12_1": 123.81,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 36.17,
+   "currency": "CAD",
+   "ret_1m": 5.42,
+   "dollar_volume_m": 7.0
+  },
+  {
+   "symbol": "CODI",
+   "name": "Compass Diversified",
+   "momentum_12_1": 122.64,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 13.85,
+   "currency": "USD",
+   "ret_1m": 13.52,
+   "dollar_volume_m": 10.3
+  },
+  {
+   "symbol": "REPL",
+   "name": "Replimune Group, Inc.",
+   "momentum_12_1": 121.79,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 24.04,
+   "currency": "USD",
+   "ret_1m": 10.38,
+   "dollar_volume_m": 57.0
+  },
+  {
+   "symbol": "CON",
+   "name": "Concentra Group Holdings Parent, Inc.",
+   "momentum_12_1": 121.57,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 43.11,
+   "currency": "USD",
+   "ret_1m": -0.78,
+   "dollar_volume_m": 37.4
+  },
+  {
+   "symbol": "JAKK",
+   "name": "JAKKS Pacific, Inc.",
+   "momentum_12_1": 119.99,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 33.65,
+   "currency": "USD",
+   "ret_1m": -8.46,
+   "dollar_volume_m": 6.1
+  },
+  {
+   "symbol": "PRCH",
+   "name": "Porch Group, Inc.",
+   "momentum_12_1": 119.85,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 23.39,
+   "currency": "USD",
+   "ret_1m": 5.65,
+   "dollar_volume_m": 32.6
+  },
+  {
+   "symbol": "DCTH",
+   "name": "Delcath Systems, Inc.",
+   "momentum_12_1": 119.47,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 20.7,
+   "currency": "USD",
+   "ret_1m": -4.92,
+   "dollar_volume_m": 11.7
+  },
+  {
+   "symbol": "FNKO",
+   "name": "Funko, Inc.",
+   "momentum_12_1": 119.19,
+   "sources": [
+    "screens"
+   ],
+   "price": 6.57,
+   "currency": "USD",
+   "ret_1m": -8.62,
+   "dollar_volume_m": 6.3
+  },
+  {
+   "symbol": "ANRO",
+   "name": "Alto Neuroscience, Inc.",
+   "momentum_12_1": 118.13,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 29.63,
+   "currency": "USD",
+   "ret_1m": -4.88,
+   "dollar_volume_m": 20.6
+  },
+  {
+   "symbol": "FET",
+   "name": "Forum Energy Technologies, Inc.",
+   "momentum_12_1": 116.67,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 70.82,
+   "currency": "USD",
+   "ret_1m": -6.53,
+   "dollar_volume_m": 10.4
+  },
+  {
+   "symbol": "SILC",
+   "name": "Silicom Ltd.",
+   "momentum_12_1": 115.34,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 42.29,
+   "currency": "USD",
+   "ret_1m": 32.16,
+   "dollar_volume_m": 15.6
+  },
+  {
+   "symbol": "TGTX",
+   "name": "TG Therapeutics, Inc.",
+   "momentum_12_1": 114.9,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 64.7,
+   "currency": "USD",
+   "ret_1m": -1.61,
+   "dollar_volume_m": 127.5
+  },
+  {
+   "symbol": "BB.TO",
+   "name": "BlackBerry Limited",
+   "momentum_12_1": 114.68,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 15.15,
+   "currency": "CAD",
+   "ret_1m": 16.45,
+   "dollar_volume_m": 45.0
+  },
+  {
+   "symbol": "BB",
+   "name": "BlackBerry Limited",
+   "momentum_12_1": 114.62,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 10.55,
+   "currency": "USD",
+   "ret_1m": 12.23,
+   "dollar_volume_m": 118.2
+  },
+  {
+   "symbol": "SEZL",
+   "name": "Sezzle Inc.",
+   "momentum_12_1": 113.46,
+   "sources": [
+    "screens"
+   ],
+   "price": 151.5,
+   "currency": "USD",
+   "ret_1m": -0.75,
+   "dollar_volume_m": 84.7
+  },
+  {
+   "symbol": "VAC",
+   "name": "Marriott Vacations Worldwide Corporation",
+   "momentum_12_1": 113.35,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 127.36,
+   "currency": "USD",
+   "ret_1m": 8.38,
+   "dollar_volume_m": 51.4
+  },
+  {
+   "symbol": "ARDT",
+   "name": "Ardent Health, Inc.",
+   "momentum_12_1": 112.99,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 16.96,
+   "currency": "USD",
+   "ret_1m": -6.76,
+   "dollar_volume_m": 22.0
+  },
+  {
+   "symbol": "LFST",
+   "name": "LifeStance Health Group, Inc.",
+   "momentum_12_1": 112.89,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 14.44,
+   "currency": "USD",
+   "ret_1m": 0.49,
+   "dollar_volume_m": 140.3
+  },
+  {
+   "symbol": "VSXY",
+   "name": "Victorias Secret & Co.",
+   "momentum_12_1": 111.24,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 77.53,
+   "currency": "USD",
+   "ret_1m": -29.43,
+   "dollar_volume_m": 208.5
+  },
+  {
+   "symbol": "MPC",
+   "name": "Marathon Petroleum Corporation",
+   "momentum_12_1": 110.59,
+   "sources": [
+    "screens"
+   ],
+   "price": 347.71,
+   "currency": "USD",
+   "ret_1m": -13.69,
+   "dollar_volume_m": 1015.3
+  },
+  {
+   "symbol": "HTFL",
+   "name": "Heartflow, Inc.",
+   "momentum_12_1": 110.55,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 41.0,
+   "currency": "USD",
+   "ret_1m": -30.63,
+   "dollar_volume_m": 65.2
+  },
+  {
+   "symbol": "LBRX",
+   "name": "LB Pharmaceuticals Inc",
+   "momentum_12_1": 109.31,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 41.87,
+   "currency": "USD",
+   "ret_1m": -6.35,
+   "dollar_volume_m": 18.1
+  },
+  {
+   "symbol": "RSKD",
+   "name": "Riskified Ltd.",
+   "momentum_12_1": 107.4,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 10.06,
+   "currency": "USD",
+   "ret_1m": -2.99,
+   "dollar_volume_m": 25.4
+  },
+  {
+   "symbol": "OPRT",
+   "name": "Oportun Financial Corporation",
+   "momentum_12_1": 107.39,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 10.52,
+   "currency": "USD",
+   "ret_1m": -10.85,
+   "dollar_volume_m": 5.1
+  },
+  {
+   "symbol": "ROIV",
+   "name": "Roivant Sciences Ltd.",
+   "momentum_12_1": 106.76,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 43.69,
+   "currency": "USD",
+   "ret_1m": 4.4,
+   "dollar_volume_m": 321.9
+  },
+  {
+   "symbol": "VLO",
+   "name": "Valero Energy Corporation",
+   "momentum_12_1": 106.65,
+   "sources": [
+    "screens"
+   ],
+   "price": 332.46,
+   "currency": "USD",
+   "ret_1m": -8.59,
+   "dollar_volume_m": 893.2
+  },
+  {
+   "symbol": "MRVI",
+   "name": "Maravai LifeSciences Holdings, Inc.",
+   "momentum_12_1": 106.43,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 6.48,
+   "currency": "USD",
+   "ret_1m": -15.84,
+   "dollar_volume_m": 14.6
+  },
+  {
+   "symbol": "BTSG",
+   "name": "BrightSpring Health Services, Inc.",
+   "momentum_12_1": 106.31,
+   "sources": [
+    "screens"
+   ],
+   "price": 66.18,
+   "currency": "USD",
+   "ret_1m": -8.87,
+   "dollar_volume_m": 228.4
+  },
+  {
+   "symbol": "INSW",
+   "name": "International Seaways, Inc.",
+   "momentum_12_1": 105.33,
+   "sources": [
+    "screens"
+   ],
+   "price": 96.6,
+   "currency": "USD",
+   "ret_1m": -4.61,
+   "dollar_volume_m": 61.9
+  },
+  {
+   "symbol": "DNTH",
+   "name": "Dianthus Therapeutics, Inc.",
+   "momentum_12_1": 104.9,
+   "sources": [
+    "screens"
+   ],
+   "price": 100.71,
+   "currency": "USD",
+   "ret_1m": 12.78,
+   "dollar_volume_m": 130.6
+  },
+  {
+   "symbol": "CYRX",
+   "name": "Cryoport, Inc.",
+   "momentum_12_1": 104.37,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 18.83,
+   "currency": "USD",
+   "ret_1m": -8.41,
+   "dollar_volume_m": 13.6
+  },
+  {
+   "symbol": "ECPG",
+   "name": "Encore Capital Group, Inc.",
+   "momentum_12_1": 103.05,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 100.99,
+   "currency": "USD",
+   "ret_1m": -10.11,
+   "dollar_volume_m": 19.6
+  },
+  {
+   "symbol": "OKTA",
+   "name": "Okta, Inc.",
+   "momentum_12_1": 102.86,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 195.5,
+   "currency": "USD",
+   "ret_1m": 7.27,
+   "dollar_volume_m": 864.4
+  },
+  {
+   "symbol": "AAMI",
+   "name": "Acadian Asset Management Inc.",
+   "momentum_12_1": 102.11,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 85.51,
+   "currency": "USD",
+   "ret_1m": -12.04,
+   "dollar_volume_m": 27.6
+  },
+  {
+   "symbol": "VIR",
+   "name": "Vir Biotechnology, Inc.",
+   "momentum_12_1": 100.46,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 10.0,
+   "currency": "USD",
+   "ret_1m": -23.84,
+   "dollar_volume_m": 31.1
+  },
+  {
+   "symbol": "EWTX",
+   "name": "Edgewise Therapeutics, Inc.",
+   "momentum_12_1": 100.38,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 45.39,
+   "currency": "USD",
+   "ret_1m": -4.58,
+   "dollar_volume_m": 59.8
+  },
+  {
+   "symbol": "SN",
+   "name": "SharkNinja, Inc.",
+   "momentum_12_1": 100.35,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 241.23,
+   "currency": "USD",
+   "ret_1m": 6.3,
+   "dollar_volume_m": 629.7
+  },
+  {
+   "symbol": "MBX",
+   "name": "MBX Biosciences, Inc.",
+   "momentum_12_1": 100.28,
+   "sources": [
+    "screens"
+   ],
+   "price": 78.91,
+   "currency": "USD",
+   "ret_1m": 36.71,
+   "dollar_volume_m": 79.9
+  },
+  {
+   "symbol": "VSTS",
+   "name": "Vestis Corporation",
+   "momentum_12_1": 100.14,
+   "sources": [
+    "screens"
+   ],
+   "price": 16.52,
+   "currency": "USD",
+   "ret_1m": 15.12,
+   "dollar_volume_m": 26.5
+  },
+  {
+   "symbol": "XMTR",
+   "name": "Xometry, Inc.",
+   "momentum_12_1": 99.95,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 103.07,
+   "currency": "USD",
+   "ret_1m": -15.84,
+   "dollar_volume_m": 73.5
+  },
+  {
+   "symbol": "FRO",
+   "name": "Frontline plc",
+   "momentum_12_1": 99.83,
+   "sources": [
+    "screens"
+   ],
+   "price": 44.74,
+   "currency": "USD",
+   "ret_1m": -1.76,
+   "dollar_volume_m": 137.7
+  },
+  {
+   "symbol": "PUBM",
+   "name": "PubMatic, Inc.",
+   "momentum_12_1": 99.57,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 22.76,
+   "currency": "USD",
+   "ret_1m": 24.3,
+   "dollar_volume_m": 19.0
+  },
+  {
+   "symbol": "FIGS",
+   "name": "FIGS, Inc.",
+   "momentum_12_1": 98.81,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 22.0,
+   "currency": "USD",
+   "ret_1m": -5.98,
+   "dollar_volume_m": 64.8
+  },
+  {
+   "symbol": "TBBB",
+   "name": "BBB Foods Inc.",
+   "momentum_12_1": 98.8,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 66.68,
+   "currency": "USD",
+   "ret_1m": -1.2,
+   "dollar_volume_m": 73.6
+  },
+  {
+   "symbol": "TRNS",
+   "name": "Transcat, Inc.",
+   "momentum_12_1": 98.53,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 106.38,
+   "currency": "USD",
+   "ret_1m": 1.2,
+   "dollar_volume_m": 12.5
+  },
+  {
+   "symbol": "VCTR",
+   "name": "Victory Capital Holdings, Inc.",
+   "momentum_12_1": 98.17,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 119.93,
+   "currency": "USD",
+   "ret_1m": -4.62,
+   "dollar_volume_m": 71.2
+  },
+  {
+   "symbol": "NSIT",
+   "name": "Insight Enterprises, Inc.",
+   "momentum_12_1": 97.01,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 160.54,
+   "currency": "USD",
+   "ret_1m": -5.25,
+   "dollar_volume_m": 113.9
+  },
+  {
+   "symbol": "GEO",
+   "name": "The GEO Group, Inc.",
+   "momentum_12_1": 96.05,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 33.48,
+   "currency": "USD",
+   "ret_1m": 2.32,
+   "dollar_volume_m": 86.6
+  },
+  {
+   "symbol": "FEIM",
+   "name": "Frequency Electronics, Inc.",
+   "momentum_12_1": 95.73,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 80.32,
+   "currency": "USD",
+   "ret_1m": 17.72,
+   "dollar_volume_m": 17.7
+  },
+  {
+   "symbol": "AXGN",
+   "name": "Axogen, Inc.",
+   "momentum_12_1": 95.36,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 61.94,
+   "currency": "USD",
+   "ret_1m": 5.65,
+   "dollar_volume_m": 78.1
+  }
+ ],
+ "large": [
+  {
+   "symbol": "MRNA",
+   "name": "Moderna, Inc.",
+   "momentum_12_1": 756.66,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 235.11,
+   "currency": "USD",
+   "ret_1m": -5.46,
+   "dollar_volume_m": 2066.3
+  },
+  {
+   "symbol": "MPC",
+   "name": "Marathon Petroleum Corporation",
+   "momentum_12_1": 110.59,
+   "sources": [
+    "screens"
+   ],
+   "price": 347.71,
+   "currency": "USD",
+   "ret_1m": -13.69,
+   "dollar_volume_m": 1015.3
+  },
+  {
+   "symbol": "VLO",
+   "name": "Valero Energy Corporation",
+   "momentum_12_1": 106.65,
+   "sources": [
+    "screens"
+   ],
+   "price": 332.46,
+   "currency": "USD",
+   "ret_1m": -8.59,
+   "dollar_volume_m": 893.2
+  },
+  {
+   "symbol": "CNC",
+   "name": "Centene Corporation",
+   "momentum_12_1": 82.27,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 60.89,
+   "currency": "USD",
+   "ret_1m": -13.61,
+   "dollar_volume_m": 348.9
+  },
+  {
+   "symbol": "VTRS",
+   "name": "Viatris Inc.",
+   "momentum_12_1": 81.55,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 19.2,
+   "currency": "USD",
+   "ret_1m": -8.83,
+   "dollar_volume_m": 184.4
+  },
+  {
+   "symbol": "PSX",
+   "name": "Phillips 66",
+   "momentum_12_1": 79.89,
+   "sources": [
+    "screens"
+   ],
+   "price": 236.42,
+   "currency": "USD",
+   "ret_1m": -8.61,
+   "dollar_volume_m": 885.0
+  },
+  {
+   "symbol": "CRWD",
+   "name": "CrowdStrike Holdings, Inc.",
+   "momentum_12_1": 76.36,
+   "sources": [
+    "reddit"
+   ],
+   "price": 231.4,
+   "currency": "USD",
+   "ret_1m": 1.02,
+   "dollar_volume_m": 3153.4
+  },
+  {
+   "symbol": "CRL",
+   "name": "Charles River Laboratories International, Inc.",
+   "momentum_12_1": 75.87,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 326.71,
+   "currency": "USD",
+   "ret_1m": -4.66,
+   "dollar_volume_m": 302.9
+  },
+  {
+   "symbol": "HUM",
+   "name": "Humana Inc.",
+   "momentum_12_1": 73.89,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 414.77,
+   "currency": "USD",
+   "ret_1m": -7.07,
+   "dollar_volume_m": 675.7
+  },
+  {
+   "symbol": "PANW",
+   "name": "Palo Alto Networks, Inc.",
+   "momentum_12_1": 73.33,
+   "sources": [
+    "reddit"
+   ],
+   "price": 439.82,
+   "currency": "USD",
+   "ret_1m": 31.5,
+   "dollar_volume_m": 3805.5
+  },
+  {
+   "symbol": "TGT",
+   "name": "Target Corporation",
+   "momentum_12_1": 71.95,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 164.3,
+   "currency": "USD",
+   "ret_1m": 0.98,
+   "dollar_volume_m": 803.6
+  },
+  {
+   "symbol": "TXN",
+   "name": "Texas Instruments Incorporated",
+   "momentum_12_1": 70.53,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 275.85,
+   "currency": "USD",
+   "ret_1m": -10.96,
+   "dollar_volume_m": 2207.1
+  },
+  {
+   "symbol": "SU.TO",
+   "name": "Suncor Energy Inc.",
+   "momentum_12_1": 62.1,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 92.33,
+   "currency": "CAD",
+   "ret_1m": -6.55,
+   "dollar_volume_m": 651.3
+  },
+  {
+   "symbol": "NUE",
+   "name": "Nucor Corporation",
+   "momentum_12_1": 59.07,
+   "sources": [
+    "screens"
+   ],
+   "price": 251.41,
+   "currency": "USD",
+   "ret_1m": -3.82,
+   "dollar_volume_m": 351.6
+  },
+  {
+   "symbol": "TRGP",
+   "name": "Targa Resources Corp.",
+   "momentum_12_1": 59.02,
+   "sources": [
+    "screens"
+   ],
+   "price": 290.82,
+   "currency": "USD",
+   "ret_1m": -0.33,
+   "dollar_volume_m": 416.7
+  },
+  {
+   "symbol": "FTNT",
+   "name": "Fortinet, Inc.",
+   "momentum_12_1": 56.98,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 173.11,
+   "currency": "USD",
+   "ret_1m": 35.14,
+   "dollar_volume_m": 922.8
+  },
+  {
+   "symbol": "BEN",
+   "name": "Franklin Templeton Inc.",
+   "momentum_12_1": 55.73,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 31.72,
+   "currency": "USD",
+   "ret_1m": -12.62,
+   "dollar_volume_m": 115.7
+  },
+  {
+   "symbol": "WST",
+   "name": "West Pharmaceutical Services, Inc.",
+   "momentum_12_1": 54.64,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 366.52,
+   "currency": "USD",
+   "ret_1m": -11.22,
+   "dollar_volume_m": 310.2
+  },
+  {
+   "symbol": "NTAP",
+   "name": "NetApp, Inc.",
+   "momentum_12_1": 53.37,
+   "sources": [
+    "screens"
+   ],
+   "price": 164.13,
+   "currency": "USD",
+   "ret_1m": -10.37,
+   "dollar_volume_m": 374.2
+  },
+  {
+   "symbol": "RVTY",
+   "name": "Revvity, Inc.",
+   "momentum_12_1": 52.89,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 147.57,
+   "currency": "USD",
+   "ret_1m": -6.75,
+   "dollar_volume_m": 160.0
+  },
+  {
+   "symbol": "SWK",
+   "name": "Stanley Black & Decker, Inc.",
+   "momentum_12_1": 52.42,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 101.71,
+   "currency": "USD",
+   "ret_1m": -12.03,
+   "dollar_volume_m": 199.0
+  },
+  {
+   "symbol": "MPWR",
+   "name": "Monolithic Power Systems, Inc.",
+   "momentum_12_1": 51.03,
+   "sources": [
+    "screens"
+   ],
+   "price": 1361.21,
+   "currency": "USD",
+   "ret_1m": -7.94,
+   "dollar_volume_m": 1115.9
+  },
+  {
+   "symbol": "HAS",
+   "name": "Hasbro, Inc.",
+   "momentum_12_1": 50.95,
+   "sources": [
+    "screens"
+   ],
+   "price": 118.85,
+   "currency": "USD",
+   "ret_1m": -4.17,
+   "dollar_volume_m": 283.3
+  },
+  {
+   "symbol": "MRK",
+   "name": "Merck & Co., Inc.",
+   "momentum_12_1": 50.76,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 139.17,
+   "currency": "USD",
+   "ret_1m": -5.44,
+   "dollar_volume_m": 1577.4
+  },
+  {
+   "symbol": "MAR",
+   "name": "Marriott International, Inc.",
+   "momentum_12_1": 49.56,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 417.82,
+   "currency": "USD",
+   "ret_1m": -2.65,
+   "dollar_volume_m": 621.5
+  },
+  {
+   "symbol": "GWW",
+   "name": "W.W. Grainger, Inc.",
+   "momentum_12_1": 49.32,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 1425.41,
+   "currency": "USD",
+   "ret_1m": -4.11,
+   "dollar_volume_m": 433.7
+  },
+  {
+   "symbol": "ANET",
+   "name": "Arista Networks, Inc.",
+   "momentum_12_1": 48.6,
+   "sources": [
+    "screens"
+   ],
+   "price": 189.56,
+   "currency": "USD",
+   "ret_1m": -3.62,
+   "dollar_volume_m": 1448.2
+  },
+  {
+   "symbol": "AMGN",
+   "name": "Amgen Inc.",
+   "momentum_12_1": 48.42,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 472.32,
+   "currency": "USD",
+   "ret_1m": 0.9,
+   "dollar_volume_m": 1247.2
+  },
+  {
+   "symbol": "CPAY",
+   "name": "Corpay, Inc.",
+   "momentum_12_1": 48.26,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 436.07,
+   "currency": "USD",
+   "ret_1m": -5.6,
+   "dollar_volume_m": 215.1
+  },
+  {
+   "symbol": "CBOE",
+   "name": "Cboe Global Markets, Inc.",
+   "momentum_12_1": 48.23,
+   "sources": [
+    "reddit"
+   ],
+   "price": 374.47,
+   "currency": "USD",
+   "ret_1m": 1.43,
+   "dollar_volume_m": 368.0
+  },
+  {
+   "symbol": "IGM.TO",
+   "name": "IGM Financial Inc.",
+   "momentum_12_1": 47.9,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 83.69,
+   "currency": "CAD",
+   "ret_1m": -5.01,
+   "dollar_volume_m": 29.8
+  },
+  {
+   "symbol": "DE",
+   "name": "Deere & Company",
+   "momentum_12_1": 47.53,
+   "sources": [
+    "reddit"
+   ],
+   "price": 629.22,
+   "currency": "USD",
+   "ret_1m": -9.04,
+   "dollar_volume_m": 856.0
+  },
+  {
+   "symbol": "AIZ",
+   "name": "Assurant, Inc.",
+   "momentum_12_1": 45.04,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 300.1,
+   "currency": "USD",
+   "ret_1m": -7.2,
+   "dollar_volume_m": 116.9
+  },
+  {
+   "symbol": "LLY",
+   "name": "Eli Lilly and Company",
+   "momentum_12_1": 44.65,
+   "sources": [
+    "reddit"
+   ],
+   "price": 1374.86,
+   "currency": "USD",
+   "ret_1m": -4.34,
+   "dollar_volume_m": 4166.1
+  },
+  {
+   "symbol": "HST",
+   "name": "Host Hotels & Resorts, Inc.",
+   "momentum_12_1": 44.58,
+   "sources": [
+    "screens"
+   ],
+   "price": 25.06,
+   "currency": "USD",
+   "ret_1m": -2.79,
+   "dollar_volume_m": 180.1
+  },
+  {
+   "symbol": "MSI",
+   "name": "Motorola Solutions, Inc.",
+   "momentum_12_1": 44.37,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 549.02,
+   "currency": "USD",
+   "ret_1m": 2.58,
+   "dollar_volume_m": 619.8
+  },
+  {
+   "symbol": "BAX",
+   "name": "Baxter International Inc.",
+   "momentum_12_1": 44.25,
+   "sources": [
+    "reddit"
+   ],
+   "price": 25.59,
+   "currency": "USD",
+   "ret_1m": -2.85,
+   "dollar_volume_m": 136.1
+  },
+  {
+   "symbol": "DGX",
+   "name": "Quest Diagnostics Incorporated",
+   "momentum_12_1": 44.11,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 264.44,
+   "currency": "USD",
+   "ret_1m": 2.22,
+   "dollar_volume_m": 269.1
+  },
+  {
+   "symbol": "GWO.TO",
+   "name": "Great-West Lifeco Inc.",
+   "momentum_12_1": 43.9,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 88.16,
+   "currency": "CAD",
+   "ret_1m": -6.12,
+   "dollar_volume_m": 147.7
+  },
+  {
+   "symbol": "TRV",
+   "name": "The Travelers Companies, Inc.",
+   "momentum_12_1": 43.5,
+   "sources": [
+    "screens"
+   ],
+   "price": 379.68,
+   "currency": "USD",
+   "ret_1m": -4.95,
+   "dollar_volume_m": 576.6
+  },
+  {
+   "symbol": "BIIB",
+   "name": "Biogen Inc.",
+   "momentum_12_1": 42.71,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 301.84,
+   "currency": "USD",
+   "ret_1m": 19.12,
+   "dollar_volume_m": 407.4
+  },
+  {
+   "symbol": "COP",
+   "name": "ConocoPhillips",
+   "momentum_12_1": 42.41,
+   "sources": [
+    "screens"
+   ],
+   "price": 128.37,
+   "currency": "USD",
+   "ret_1m": -6.88,
+   "dollar_volume_m": 894.6
+  },
+  {
+   "symbol": "LH",
+   "name": "Labcorp Holdings Inc.",
+   "momentum_12_1": 42.09,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 377.94,
+   "currency": "USD",
+   "ret_1m": 1.53,
+   "dollar_volume_m": 247.9
+  },
+  {
+   "symbol": "ABNB",
+   "name": "Airbnb, Inc.",
+   "momentum_12_1": 41.99,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 189.61,
+   "currency": "USD",
+   "ret_1m": 4.68,
+   "dollar_volume_m": 859.5
+  },
+  {
+   "symbol": "BBY",
+   "name": "Best Buy Co., Inc.",
+   "momentum_12_1": 41.89,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 97.54,
+   "currency": "USD",
+   "ret_1m": -7.25,
+   "dollar_volume_m": 331.1
+  },
+  {
+   "symbol": "URI",
+   "name": "United Rentals, Inc.",
+   "momentum_12_1": 41.44,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 1056.86,
+   "currency": "USD",
+   "ret_1m": -8.16,
+   "dollar_volume_m": 641.7
+  },
+  {
+   "symbol": "WAB",
+   "name": "Westinghouse Air Brake Technologies Corporation",
+   "momentum_12_1": 41.1,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 285.99,
+   "currency": "USD",
+   "ret_1m": -5.98,
+   "dollar_volume_m": 278.6
+  },
+  {
+   "symbol": "CAH",
+   "name": "Cardinal Health, Inc.",
+   "momentum_12_1": 39.97,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 267.29,
+   "currency": "USD",
+   "ret_1m": -3.66,
+   "dollar_volume_m": 504.9
+  },
+  {
+   "symbol": "CSX",
+   "name": "CSX Corporation",
+   "momentum_12_1": 39.92,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 48.37,
+   "currency": "USD",
+   "ret_1m": -6.8,
+   "dollar_volume_m": 533.1
+  },
+  {
+   "symbol": "GILD",
+   "name": "Gilead Sciences, Inc.",
+   "momentum_12_1": 39.88,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 166.23,
+   "currency": "USD",
+   "ret_1m": -2.06,
+   "dollar_volume_m": 1137.9
+  },
+  {
+   "symbol": "GRMN",
+   "name": "Garmin Ltd.",
+   "momentum_12_1": 39.79,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 275.48,
+   "currency": "USD",
+   "ret_1m": -6.28,
+   "dollar_volume_m": 182.5
+  },
+  {
+   "symbol": "NDSN",
+   "name": "Nordson Corporation",
+   "momentum_12_1": 39.31,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 325.99,
+   "currency": "USD",
+   "ret_1m": -0.98,
+   "dollar_volume_m": 102.5
+  },
+  {
+   "symbol": "HLT",
+   "name": "Hilton Worldwide Holdings Inc.",
+   "momentum_12_1": 38.96,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 365.18,
+   "currency": "USD",
+   "ret_1m": -3.11,
+   "dollar_volume_m": 591.1
+  },
+  {
+   "symbol": "KO",
+   "name": "The Coca-Cola Company",
+   "momentum_12_1": 38.96,
+   "sources": [
+    "trending",
+    "reddit"
+   ],
+   "price": 94.18,
+   "currency": "USD",
+   "ret_1m": -3.47,
+   "dollar_volume_m": 1961.1
+  },
+  {
+   "symbol": "BALL",
+   "name": "Ball Corporation",
+   "momentum_12_1": 37.77,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 64.75,
+   "currency": "USD",
+   "ret_1m": -1.61,
+   "dollar_volume_m": 119.1
+  },
+  {
+   "symbol": "BDX",
+   "name": "Becton, Dickinson and Company",
+   "momentum_12_1": 37.53,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 209.73,
+   "currency": "USD",
+   "ret_1m": -2.23,
+   "dollar_volume_m": 391.1
+  },
+  {
+   "symbol": "IEX",
+   "name": "IDEX Corporation",
+   "momentum_12_1": 35.94,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 226.04,
+   "currency": "USD",
+   "ret_1m": -5.8,
+   "dollar_volume_m": 159.0
+  },
+  {
+   "symbol": "JNJ",
+   "name": "Johnson & Johnson",
+   "momentum_12_1": 35.77,
+   "sources": [
+    "trending",
+    "reddit"
+   ],
+   "price": 258.48,
+   "currency": "USD",
+   "ret_1m": -7.82,
+   "dollar_volume_m": 2211.3
+  },
+  {
+   "symbol": "FAST",
+   "name": "Fastenal Company",
+   "momentum_12_1": 35.57,
+   "sources": [
+    "reddit"
+   ],
+   "price": 52.41,
+   "currency": "USD",
+   "ret_1m": -5.55,
+   "dollar_volume_m": 368.2
+  },
+  {
+   "symbol": "XYZ",
+   "name": "Block, Inc.",
+   "momentum_12_1": 35.45,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 74.63,
+   "currency": "USD",
+   "ret_1m": -12.94,
+   "dollar_volume_m": 471.8
+  },
+  {
+   "symbol": "CHD",
+   "name": "Church & Dwight Co., Inc.",
+   "momentum_12_1": 34.46,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 111.59,
+   "currency": "USD",
+   "ret_1m": -0.38,
+   "dollar_volume_m": 249.6
+  },
+  {
+   "symbol": "EG",
+   "name": "Everest Group, Ltd.",
+   "momentum_12_1": 34.32,
+   "sources": [
+    "screens"
+   ],
+   "price": 388.3,
+   "currency": "USD",
+   "ret_1m": -8.36,
+   "dollar_volume_m": 180.9
+  },
+  {
+   "symbol": "CNR.TO",
+   "name": "Canadian National Railway Company",
+   "momentum_12_1": 34.19,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 175.41,
+   "currency": "CAD",
+   "ret_1m": -3.57,
+   "dollar_volume_m": 263.2
+  },
+  {
+   "symbol": "LIN",
+   "name": "Linde plc",
+   "momentum_12_1": 34.1,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 504.56,
+   "currency": "USD",
+   "ret_1m": -4.18,
+   "dollar_volume_m": 1109.0
+  },
+  {
+   "symbol": "MAS",
+   "name": "Masco Corporation",
+   "momentum_12_1": 33.83,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 83.09,
+   "currency": "USD",
+   "ret_1m": -2.14,
+   "dollar_volume_m": 162.5
+  },
+  {
+   "symbol": "SJM",
+   "name": "The J. M. Smucker Company",
+   "momentum_12_1": 33.49,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 130.23,
+   "currency": "USD",
+   "ret_1m": -2.13,
+   "dollar_volume_m": 201.4
+  },
+  {
+   "symbol": "VEEV",
+   "name": "Veeva Systems Inc.",
+   "momentum_12_1": 32.98,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 264.62,
+   "currency": "USD",
+   "ret_1m": -13.17,
+   "dollar_volume_m": 444.7
+  },
+  {
+   "symbol": "MCK",
+   "name": "McKesson Corporation",
+   "momentum_12_1": 32.8,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 1071.0,
+   "currency": "USD",
+   "ret_1m": -0.81,
+   "dollar_volume_m": 747.6
+  },
+  {
+   "symbol": "CTC-A.TO",
+   "name": "Canadian Tire Corporation, Limited",
+   "momentum_12_1": 32.21,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 217.92,
+   "currency": "CAD",
+   "ret_1m": -0.84,
+   "dollar_volume_m": 45.9
+  },
+  {
+   "symbol": "PPL.TO",
+   "name": "Pembina Pipeline Corporation",
+   "momentum_12_1": 32.18,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 71.53,
+   "currency": "CAD",
+   "ret_1m": 0.31,
+   "dollar_volume_m": 196.5
+  },
+  {
+   "symbol": "REGN",
+   "name": "Regeneron Pharmaceuticals, Inc.",
+   "momentum_12_1": 32.12,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 1041.1,
+   "currency": "USD",
+   "ret_1m": 8.51,
+   "dollar_volume_m": 871.4
+  },
+  {
+   "symbol": "MO",
+   "name": "Altria Group, Inc.",
+   "momentum_12_1": 31.87,
+   "sources": [
+    "reddit"
+   ],
+   "price": 75.41,
+   "currency": "USD",
+   "ret_1m": -2.56,
+   "dollar_volume_m": 553.3
+  },
+  {
+   "symbol": "SBUX",
+   "name": "Starbucks Corporation",
+   "momentum_12_1": 31.06,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 102.76,
+   "currency": "USD",
+   "ret_1m": -6.49,
+   "dollar_volume_m": 814.9
+  },
+  {
+   "symbol": "ABBV",
+   "name": "AbbVie Inc.",
+   "momentum_12_1": 30.99,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 290.78,
+   "currency": "USD",
+   "ret_1m": -1.42,
+   "dollar_volume_m": 1646.4
+  },
+  {
+   "symbol": "V",
+   "name": "Visa Inc.",
+   "momentum_12_1": 30.65,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 429.4,
+   "currency": "USD",
+   "ret_1m": 0.9,
+   "dollar_volume_m": 2712.7
+  },
+  {
+   "symbol": "DAL",
+   "name": "Delta Air Lines, Inc.",
+   "momentum_12_1": 30.59,
+   "sources": [
+    "screens"
+   ],
+   "price": 85.58,
+   "currency": "USD",
+   "ret_1m": -6.29,
+   "dollar_volume_m": 425.3
+  },
+  {
+   "symbol": "CP.TO",
+   "name": "Canadian Pacific Kansas City Limited",
+   "momentum_12_1": 30.4,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 129.47,
+   "currency": "CAD",
+   "ret_1m": -3.92,
+   "dollar_volume_m": 188.4
+  },
+  {
+   "symbol": "LMT",
+   "name": "Lockheed Martin Corporation",
+   "momentum_12_1": 30.36,
+   "sources": [
+    "reddit"
+   ],
+   "price": 610.34,
+   "currency": "USD",
+   "ret_1m": 0.05,
+   "dollar_volume_m": 658.8
+  },
+  {
+   "symbol": "ALL",
+   "name": "The Allstate Corporation",
+   "momentum_12_1": 30.32,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 251.04,
+   "currency": "USD",
+   "ret_1m": -4.25,
+   "dollar_volume_m": 431.7
+  },
+  {
+   "symbol": "LYV",
+   "name": "Live Nation Entertainment, Inc.",
+   "momentum_12_1": 29.78,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 195.93,
+   "currency": "USD",
+   "ret_1m": 8.75,
+   "dollar_volume_m": 506.9
+  },
+  {
+   "symbol": "VRSN",
+   "name": "VeriSign, Inc.",
+   "momentum_12_1": 29.63,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 324.75,
+   "currency": "USD",
+   "ret_1m": 3.39,
+   "dollar_volume_m": 332.0
+  },
+  {
+   "symbol": "KDP",
+   "name": "Keurig Dr Pepper Inc.",
+   "momentum_12_1": 29.53,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 32.94,
+   "currency": "USD",
+   "ret_1m": -13.88,
+   "dollar_volume_m": 714.8
+  },
+  {
+   "symbol": "WELL",
+   "name": "Welltower Inc.",
+   "momentum_12_1": 29.45,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 251.32,
+   "currency": "USD",
+   "ret_1m": 1.61,
+   "dollar_volume_m": 723.4
+  },
+  {
+   "symbol": "CU.TO",
+   "name": "Canadian Utilities Limited",
+   "momentum_12_1": 29.44,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 55.56,
+   "currency": "CAD",
+   "ret_1m": 4.36,
+   "dollar_volume_m": 29.3
+  },
+  {
+   "symbol": "SPG",
+   "name": "Simon Property Group, Inc.",
+   "momentum_12_1": 29.23,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 227.78,
+   "currency": "USD",
+   "ret_1m": -2.97,
+   "dollar_volume_m": 308.1
+  },
+  {
+   "symbol": "RCL",
+   "name": "Royal Caribbean Cruises Ltd.",
+   "momentum_12_1": 28.72,
+   "sources": [
+    "screens"
+   ],
+   "price": 330.94,
+   "currency": "USD",
+   "ret_1m": -1.26,
+   "dollar_volume_m": 594.1
+  },
+  {
+   "symbol": "EXPD",
+   "name": "Expeditors International of Washington, Inc.",
+   "momentum_12_1": 28.57,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 201.22,
+   "currency": "USD",
+   "ret_1m": 3.41,
+   "dollar_volume_m": 271.6
+  },
+  {
+   "symbol": "POW.TO",
+   "name": "Power Corporation of Canada",
+   "momentum_12_1": 28.5,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 91.72,
+   "currency": "CAD",
+   "ret_1m": -1.3,
+   "dollar_volume_m": 148.3
+  },
+  {
+   "symbol": "INCY",
+   "name": "Incyte Corporation",
+   "momentum_12_1": 28.47,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 116.58,
+   "currency": "USD",
+   "ret_1m": -4.65,
+   "dollar_volume_m": 179.7
+  },
+  {
+   "symbol": "UNP",
+   "name": "Union Pacific Corporation",
+   "momentum_12_1": 28.3,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 286.6,
+   "currency": "USD",
+   "ret_1m": -5.13,
+   "dollar_volume_m": 905.0
+  },
+  {
+   "symbol": "DRI",
+   "name": "Darden Restaurants, Inc.",
+   "momentum_12_1": 27.82,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 231.92,
+   "currency": "USD",
+   "ret_1m": 1.3,
+   "dollar_volume_m": 238.6
+  },
+  {
+   "symbol": "KIM",
+   "name": "Kimco Realty Corporation",
+   "momentum_12_1": 27.72,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 24.91,
+   "currency": "USD",
+   "ret_1m": -2.77,
+   "dollar_volume_m": 186.4
+  },
+  {
+   "symbol": "AAPL",
+   "name": "Apple Inc.",
+   "momentum_12_1": 27.56,
+   "sources": [
+    "screens",
+    "fool",
+    "reddit"
+   ],
+   "price": 338.65,
+   "currency": "USD",
+   "ret_1m": -4.77,
+   "dollar_volume_m": 14720.7
+  },
+  {
+   "symbol": "SWKS",
+   "name": "Skyworks Solutions, Inc.",
+   "momentum_12_1": 27.36,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 78.21,
+   "currency": "USD",
+   "ret_1m": -10.76,
+   "dollar_volume_m": 295.8
+  },
+  {
+   "symbol": "DD",
+   "name": "DuPont de Nemours, Inc.",
+   "momentum_12_1": 26.63,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 154.78,
+   "currency": "USD",
+   "ret_1m": -0.53,
+   "dollar_volume_m": 206.2
+  },
+  {
+   "symbol": "IFF",
+   "name": "International Flavors & Fragrances Inc.",
+   "momentum_12_1": 26.39,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 81.7,
+   "currency": "USD",
+   "ret_1m": -1.15,
+   "dollar_volume_m": 180.2
+  },
+  {
+   "symbol": "TDY",
+   "name": "Teledyne Technologies Incorporated",
+   "momentum_12_1": 26.13,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 656.27,
+   "currency": "USD",
+   "ret_1m": 0.79,
+   "dollar_volume_m": 182.1
+  },
+  {
+   "symbol": "EW",
+   "name": "Edwards Lifesciences Corporation",
+   "momentum_12_1": 26.08,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 105.83,
+   "currency": "USD",
+   "ret_1m": 0.02,
+   "dollar_volume_m": 397.2
+  },
+  {
+   "symbol": "MG.TO",
+   "name": "Magna International Inc.",
+   "momentum_12_1": 26.08,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 93.35,
+   "currency": "CAD",
+   "ret_1m": 4.93,
+   "dollar_volume_m": 127.0
+  },
+  {
+   "symbol": "CL",
+   "name": "Colgate-Palmolive Company",
+   "momentum_12_1": 26.03,
+   "sources": [
+    "reddit"
+   ],
+   "price": 96.65,
+   "currency": "USD",
+   "ret_1m": -1.38,
+   "dollar_volume_m": 558.6
+  },
+  {
+   "symbol": "CSCO",
+   "name": "Cisco Systems, Inc.",
+   "momentum_12_1": 25.56,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 117.58,
+   "currency": "USD",
+   "ret_1m": 16.69,
+   "dollar_volume_m": 2582.7
+  },
+  {
+   "symbol": "PSA",
+   "name": "Public Storage",
+   "momentum_12_1": 25.45,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 330.56,
+   "currency": "USD",
+   "ret_1m": -1.54,
+   "dollar_volume_m": 253.8
+  },
+  {
+   "symbol": "TMO",
+   "name": "Thermo Fisher Scientific Inc.",
+   "momentum_12_1": 25.08,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 671.34,
+   "currency": "USD",
+   "ret_1m": -6.46,
+   "dollar_volume_m": 1271.1
+  },
+  {
+   "symbol": "ED",
+   "name": "Consolidated Edison, Inc.",
+   "momentum_12_1": 24.93,
+   "sources": [
+    "reddit"
+   ],
+   "price": 116.56,
+   "currency": "USD",
+   "ret_1m": -2.21,
+   "dollar_volume_m": 366.8
+  },
+  {
+   "symbol": "CB",
+   "name": "Chubb Limited",
+   "momentum_12_1": 24.89,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 356.23,
+   "currency": "USD",
+   "ret_1m": -3.81,
+   "dollar_volume_m": 669.8
+  },
+  {
+   "symbol": "PKG",
+   "name": "Packaging Corporation of America",
+   "momentum_12_1": 24.87,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 240.99,
+   "currency": "USD",
+   "ret_1m": -4.75,
+   "dollar_volume_m": 168.8
+  },
+  {
+   "symbol": "GPN",
+   "name": "Global Payments Inc.",
+   "momentum_12_1": 24.76,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 86.78,
+   "currency": "USD",
+   "ret_1m": -13.42,
+   "dollar_volume_m": 246.7
+  },
+  {
+   "symbol": "PPG",
+   "name": "PPG Industries, Inc.",
+   "momentum_12_1": 24.42,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 120.52,
+   "currency": "USD",
+   "ret_1m": -3.56,
+   "dollar_volume_m": 173.7
+  },
+  {
+   "symbol": "MTD",
+   "name": "Mettler-Toledo International Inc.",
+   "momentum_12_1": 24.41,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 1669.49,
+   "currency": "USD",
+   "ret_1m": -4.55,
+   "dollar_volume_m": 238.9
+  },
+  {
+   "symbol": "COST",
+   "name": "Costco Wholesale Corporation",
+   "momentum_12_1": 24.38,
+   "sources": [
+    "news",
+    "reddit"
+   ],
+   "price": 1048.88,
+   "currency": "USD",
+   "ret_1m": -3.56,
+   "dollar_volume_m": 2773.4
+  },
+  {
+   "symbol": "TRP.TO",
+   "name": "TC Energy Corporation",
+   "momentum_12_1": 24.1,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 92.17,
+   "currency": "CAD",
+   "ret_1m": 0.14,
+   "dollar_volume_m": 389.5
+  },
+  {
+   "symbol": "FFIV",
+   "name": "F5, Inc.",
+   "momentum_12_1": 23.99,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 398.95,
+   "currency": "USD",
+   "ret_1m": 24.67,
+   "dollar_volume_m": 420.6
+  },
+  {
+   "symbol": "FTV",
+   "name": "Fortive Corporation",
+   "momentum_12_1": 23.88,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 63.91,
+   "currency": "USD",
+   "ret_1m": -5.86,
+   "dollar_volume_m": 157.1
+  },
+  {
+   "symbol": "MDLZ",
+   "name": "Mondelez International, Inc.",
+   "momentum_12_1": 23.77,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 64.59,
+   "currency": "USD",
+   "ret_1m": -3.16,
+   "dollar_volume_m": 593.6
+  },
+  {
+   "symbol": "A",
+   "name": "Agilent Technologies, Inc.",
+   "momentum_12_1": 23.33,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 176.13,
+   "currency": "USD",
+   "ret_1m": -0.46,
+   "dollar_volume_m": 341.1
+  },
+  {
+   "symbol": "IQV",
+   "name": "IQVIA Holdings Inc.",
+   "momentum_12_1": 23.14,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 255.74,
+   "currency": "USD",
+   "ret_1m": -6.84,
+   "dollar_volume_m": 370.1
+  },
+  {
+   "symbol": "VRTX",
+   "name": "Vertex Pharmaceuticals Incorporated",
+   "momentum_12_1": 23.03,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 521.38,
+   "currency": "USD",
+   "ret_1m": -4.69,
+   "dollar_volume_m": 724.2
+  },
+  {
+   "symbol": "MSCI",
+   "name": "MSCI Inc.",
+   "momentum_12_1": 22.92,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 640.46,
+   "currency": "USD",
+   "ret_1m": -3.19,
+   "dollar_volume_m": 345.8
+  },
+  {
+   "symbol": "FNV.TO",
+   "name": "Franco-Nevada Corporation",
+   "momentum_12_1": 22.86,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 359.99,
+   "currency": "CAD",
+   "ret_1m": 2.01,
+   "dollar_volume_m": 137.0
+  },
+  {
+   "symbol": "EXR",
+   "name": "Extra Space Storage Inc.",
+   "momentum_12_1": 22.68,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 157.63,
+   "currency": "USD",
+   "ret_1m": -0.99,
+   "dollar_volume_m": 173.2
+  },
+  {
+   "symbol": "MA",
+   "name": "Mastercard Incorporated",
+   "momentum_12_1": 22.62,
+   "sources": [
+    "reddit"
+   ],
+   "price": 661.33,
+   "currency": "USD",
+   "ret_1m": 0.09,
+   "dollar_volume_m": 1828.9
+  },
+  {
+   "symbol": "DOC",
+   "name": "Healthpeak Properties, Inc.",
+   "momentum_12_1": 22.56,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 20.04,
+   "currency": "USD",
+   "ret_1m": -1.67,
+   "dollar_volume_m": 125.8
+  },
+  {
+   "symbol": "CTAS",
+   "name": "Cintas Corporation",
+   "momentum_12_1": 22.48,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 223.09,
+   "currency": "USD",
+   "ret_1m": -1.83,
+   "dollar_volume_m": 473.3
+  },
+  {
+   "symbol": "FTS.TO",
+   "name": "Fortis Inc.",
+   "momentum_12_1": 22.16,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 84.68,
+   "currency": "CAD",
+   "ret_1m": 0.3,
+   "dollar_volume_m": 187.7
+  },
+  {
+   "symbol": "EMR",
+   "name": "Emerson Electric Co.",
+   "momentum_12_1": 21.93,
+   "sources": [
+    "reddit"
+   ],
+   "price": 154.38,
+   "currency": "USD",
+   "ret_1m": -7.59,
+   "dollar_volume_m": 463.2
+  },
+  {
+   "symbol": "CCL-B.TO",
+   "name": "CCL Industries Inc.",
+   "momentum_12_1": 21.85,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 106.39,
+   "currency": "CAD",
+   "ret_1m": 5.17,
+   "dollar_volume_m": 51.9
+  },
+  {
+   "symbol": "VLTO",
+   "name": "Veralto Corporation",
+   "momentum_12_1": 21.5,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 115.61,
+   "currency": "USD",
+   "ret_1m": -2.66,
+   "dollar_volume_m": 248.4
+  },
+  {
+   "symbol": "GE",
+   "name": "GE Aerospace",
+   "momentum_12_1": 20.86,
+   "sources": [
+    "trending",
+    "reddit"
+   ],
+   "price": 346.19,
+   "currency": "USD",
+   "ret_1m": 1.0,
+   "dollar_volume_m": 1303.6
+  },
+  {
+   "symbol": "WPM.TO",
+   "name": "Wheaton Precious Metals Corp.",
+   "momentum_12_1": 20.71,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 192.04,
+   "currency": "CAD",
+   "ret_1m": 2.17,
+   "dollar_volume_m": 146.0
+  },
+  {
+   "symbol": "ZBRA",
+   "name": "Zebra Technologies Corporation",
+   "momentum_12_1": 20.69,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 307.62,
+   "currency": "USD",
+   "ret_1m": -6.05,
+   "dollar_volume_m": 149.5
+  },
+  {
+   "symbol": "X.TO",
+   "name": "TMX Group Limited",
+   "momentum_12_1": 20.66,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 63.66,
+   "currency": "CAD",
+   "ret_1m": 1.4,
+   "dollar_volume_m": 49.9
+  },
+  {
+   "symbol": "RSG",
+   "name": "Republic Services, Inc.",
+   "momentum_12_1": 20.14,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 245.81,
+   "currency": "USD",
+   "ret_1m": -1.42,
+   "dollar_volume_m": 335.2
+  },
+  {
+   "symbol": "BRK-B",
+   "name": "Berkshire Hathaway Inc.",
+   "momentum_12_1": 19.94,
+   "sources": [
+    "trending"
+   ],
+   "price": 560.72,
+   "currency": "USD",
+   "ret_1m": -4.68,
+   "dollar_volume_m": 2589.5
+  },
+  {
+   "symbol": "PG",
+   "name": "The Procter & Gamble Company",
+   "momentum_12_1": 19.92,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 173.06,
+   "currency": "USD",
+   "ret_1m": 3.21,
+   "dollar_volume_m": 1551.4
+  },
+  {
+   "symbol": "ECL",
+   "name": "Ecolab Inc.",
+   "momentum_12_1": 19.59,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 303.04,
+   "currency": "USD",
+   "ret_1m": -1.57,
+   "dollar_volume_m": 423.7
+  },
+  {
+   "symbol": "NDAQ",
+   "name": "Nasdaq, Inc.",
+   "momentum_12_1": 19.33,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 111.33,
+   "currency": "USD",
+   "ret_1m": 1.5,
+   "dollar_volume_m": 379.4
+  },
+  {
+   "symbol": "ALLE",
+   "name": "Allegion plc",
+   "momentum_12_1": 19.22,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 186.15,
+   "currency": "USD",
+   "ret_1m": -2.59,
+   "dollar_volume_m": 154.7
+  },
+  {
+   "symbol": "WCN.TO",
+   "name": "Waste Connections, Inc.",
+   "momentum_12_1": 19.1,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 252.89,
+   "currency": "CAD",
+   "ret_1m": -8.42,
+   "dollar_volume_m": 103.6
+  },
+  {
+   "symbol": "WAT",
+   "name": "Waters Corporation",
+   "momentum_12_1": 18.97,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 460.78,
+   "currency": "USD",
+   "ret_1m": -2.15,
+   "dollar_volume_m": 422.5
+  },
+  {
+   "symbol": "ACGL",
+   "name": "Arch Capital Group Ltd.",
+   "momentum_12_1": 18.95,
+   "sources": [
+    "screens"
+   ],
+   "price": 100.17,
+   "currency": "USD",
+   "ret_1m": -8.24,
+   "dollar_volume_m": 192.1
+  },
+  {
+   "symbol": "DXCM",
+   "name": "DexCom, Inc.",
+   "momentum_12_1": 18.93,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 77.64,
+   "currency": "USD",
+   "ret_1m": -3.37,
+   "dollar_volume_m": 396.3
+  },
+  {
+   "symbol": "CME",
+   "name": "CME Group Inc.",
+   "momentum_12_1": 18.6,
+   "sources": [
+    "reddit"
+   ],
+   "price": 314.63,
+   "currency": "USD",
+   "ret_1m": -0.39,
+   "dollar_volume_m": 611.8
+  },
+  {
+   "symbol": "ADP",
+   "name": "Automatic Data Processing, Inc.",
+   "momentum_12_1": 18.14,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 311.3,
+   "currency": "USD",
+   "ret_1m": 1.61,
+   "dollar_volume_m": 664.9
+  },
+  {
+   "symbol": "WN.TO",
+   "name": "George Weston Limited",
+   "momentum_12_1": 18.03,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 119.73,
+   "currency": "CAD",
+   "ret_1m": 7.57,
+   "dollar_volume_m": 44.8
+  },
+  {
+   "symbol": "AJG",
+   "name": "Arthur J. Gallagher & Co.",
+   "momentum_12_1": 17.28,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 276.24,
+   "currency": "USD",
+   "ret_1m": -2.05,
+   "dollar_volume_m": 386.2
+  },
+  {
+   "symbol": "NXPI",
+   "name": "NXP Semiconductors N.V.",
+   "momentum_12_1": 16.78,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 252.0,
+   "currency": "USD",
+   "ret_1m": -6.5,
+   "dollar_volume_m": 1352.5
+  },
+  {
+   "symbol": "CCL",
+   "name": "Carnival Corporation Ltd.",
+   "momentum_12_1": 16.75,
+   "sources": [
+    "screens"
+   ],
+   "price": 29.46,
+   "currency": "USD",
+   "ret_1m": -3.98,
+   "dollar_volume_m": 442.5
+  },
+  {
+   "symbol": "VZ",
+   "name": "Verizon Communications Inc.",
+   "momentum_12_1": 16.74,
+   "sources": [
+    "screens"
+   ],
+   "price": 47.93,
+   "currency": "USD",
+   "ret_1m": 2.85,
+   "dollar_volume_m": 952.0
+  },
+  {
+   "symbol": "LUV",
+   "name": "Southwest Airlines Co.",
+   "momentum_12_1": 16.71,
+   "sources": [
+    "screens"
+   ],
+   "price": 43.74,
+   "currency": "USD",
+   "ret_1m": -5.9,
+   "dollar_volume_m": 216.6
+  },
+  {
+   "symbol": "CINF",
+   "name": "Cincinnati Financial Corporation",
+   "momentum_12_1": 16.7,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 176.46,
+   "currency": "USD",
+   "ret_1m": -7.02,
+   "dollar_volume_m": 101.0
+  },
+  {
+   "symbol": "HSIC",
+   "name": "Henry Schein, Inc.",
+   "momentum_12_1": 16.53,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 86.68,
+   "currency": "USD",
+   "ret_1m": -1.97,
+   "dollar_volume_m": 141.4
+  },
+  {
+   "symbol": "J",
+   "name": "Jacobs Solutions Inc.",
+   "momentum_12_1": 16.42,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 149.75,
+   "currency": "USD",
+   "ret_1m": -4.9,
+   "dollar_volume_m": 133.8
+  },
+  {
+   "symbol": "VTR",
+   "name": "Ventas, Inc.",
+   "momentum_12_1": 16.32,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 88.69,
+   "currency": "USD",
+   "ret_1m": -1.91,
+   "dollar_volume_m": 296.3
+  },
+  {
+   "symbol": "AWK",
+   "name": "American Water Works Company, Inc.",
+   "momentum_12_1": 16.27,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 157.89,
+   "currency": "USD",
+   "ret_1m": 5.5,
+   "dollar_volume_m": 305.6
+  },
+  {
+   "symbol": "FDS",
+   "name": "FactSet Research Systems Inc.",
+   "momentum_12_1": 16.19,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 308.14,
+   "currency": "USD",
+   "ret_1m": -7.98,
+   "dollar_volume_m": 132.5
+  },
+  {
+   "symbol": "REI-UN.TO",
+   "name": "RioCan Real Estate Investment Trust",
+   "momentum_12_1": 16.17,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 21.8,
+   "currency": "CAD",
+   "ret_1m": 2.88,
+   "dollar_volume_m": 23.8
+  },
+  {
+   "symbol": "CDW",
+   "name": "CDW Corporation",
+   "momentum_12_1": 15.74,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 167.82,
+   "currency": "USD",
+   "ret_1m": -3.04,
+   "dollar_volume_m": 222.1
+  },
+  {
+   "symbol": "ZBH",
+   "name": "Zimmer Biomet Holdings, Inc.",
+   "momentum_12_1": 15.45,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 106.69,
+   "currency": "USD",
+   "ret_1m": -0.73,
+   "dollar_volume_m": 227.5
+  },
+  {
+   "symbol": "RTX",
+   "name": "RTX Corporation",
+   "momentum_12_1": 15.21,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 206.04,
+   "currency": "USD",
+   "ret_1m": 2.36,
+   "dollar_volume_m": 792.7
+  },
+  {
+   "symbol": "DLTR",
+   "name": "Dollar Tree, Inc.",
+   "momentum_12_1": 15.03,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 147.88,
+   "currency": "USD",
+   "ret_1m": 3.48,
+   "dollar_volume_m": 369.1
+  },
+  {
+   "symbol": "ATD.TO",
+   "name": "Alimentation Couche-Tard Inc.",
+   "momentum_12_1": 15.02,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 85.59,
+   "currency": "CAD",
+   "ret_1m": 3.77,
+   "dollar_volume_m": 141.8
+  },
+  {
+   "symbol": "WM",
+   "name": "Waste Management, Inc.",
+   "momentum_12_1": 14.89,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 240.53,
+   "currency": "USD",
+   "ret_1m": 0.1,
+   "dollar_volume_m": 457.9
+  },
+  {
+   "symbol": "AMZN",
+   "name": "Amazon.com, Inc.",
+   "momentum_12_1": 14.84,
+   "sources": [
+    "screens",
+    "fool",
+    "reddit"
+   ],
+   "price": 252.39,
+   "currency": "USD",
+   "ret_1m": -5.18,
+   "dollar_volume_m": 10975.4
+  },
+  {
+   "symbol": "OMC",
+   "name": "Omnicom Group Inc.",
+   "momentum_12_1": 14.8,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 89.95,
+   "currency": "USD",
+   "ret_1m": 1.2,
+   "dollar_volume_m": 235.7
+  },
+  {
+   "symbol": "MRSH",
+   "name": "Marsh & McLennan Companies, Inc.",
+   "momentum_12_1": 14.7,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 210.65,
+   "currency": "USD",
+   "ret_1m": 1.51,
+   "dollar_volume_m": 477.3
+  },
+  {
+   "symbol": "FERG",
+   "name": "Ferguson Enterprises Inc.",
+   "momentum_12_1": 14.34,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 248.33,
+   "currency": "USD",
+   "ret_1m": -6.11,
+   "dollar_volume_m": 302.4
+  },
+  {
+   "symbol": "PFE",
+   "name": "Pfizer Inc.",
+   "momentum_12_1": 14.23,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 27.82,
+   "currency": "USD",
+   "ret_1m": -5.53,
+   "dollar_volume_m": 847.8
+  },
+  {
+   "symbol": "MMM",
+   "name": "3M Company",
+   "momentum_12_1": 14.01,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 186.55,
+   "currency": "USD",
+   "ret_1m": -1.23,
+   "dollar_volume_m": 630.1
+  },
+  {
+   "symbol": "ITW",
+   "name": "Illinois Tool Works Inc.",
+   "momentum_12_1": 13.88,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 274.45,
+   "currency": "USD",
+   "ret_1m": -4.94,
+   "dollar_volume_m": 323.1
+  },
+  {
+   "symbol": "HPQ",
+   "name": "HP Inc.",
+   "momentum_12_1": 13.62,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 28.39,
+   "currency": "USD",
+   "ret_1m": -1.97,
+   "dollar_volume_m": 443.9
+  },
+  {
+   "symbol": "KR",
+   "name": "The Kroger Co.",
+   "momentum_12_1": 13.47,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 66.92,
+   "currency": "USD",
+   "ret_1m": -3.7,
+   "dollar_volume_m": 444.7
+  },
+  {
+   "symbol": "WRB",
+   "name": "W. R. Berkley Corporation",
+   "momentum_12_1": 13.43,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 73.28,
+   "currency": "USD",
+   "ret_1m": -4.42,
+   "dollar_volume_m": 133.3
+  },
+  {
+   "symbol": "WEC",
+   "name": "WEC Energy Group, Inc.",
+   "momentum_12_1": 13.32,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 115.05,
+   "currency": "USD",
+   "ret_1m": -2.06,
+   "dollar_volume_m": 323.4
+  },
+  {
+   "symbol": "BLK",
+   "name": "BlackRock, Inc.",
+   "momentum_12_1": 13.2,
+   "sources": [
+    "reddit"
+   ],
+   "price": 1087.12,
+   "currency": "USD",
+   "ret_1m": -11.35,
+   "dollar_volume_m": 745.3
+  },
+  {
+   "symbol": "L.TO",
+   "name": "Loblaw Companies Limited",
+   "momentum_12_1": 13.19,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 70.68,
+   "currency": "CAD",
+   "ret_1m": 1.92,
+   "dollar_volume_m": 101.6
+  },
+  {
+   "symbol": "SAP.TO",
+   "name": "Saputo Inc.",
+   "momentum_12_1": 12.96,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 44.83,
+   "currency": "CAD",
+   "ret_1m": -0.53,
+   "dollar_volume_m": 49.2
+  },
+  {
+   "symbol": "DUK",
+   "name": "Duke Energy Corporation",
+   "momentum_12_1": 12.95,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 126.85,
+   "currency": "USD",
+   "ret_1m": -1.49,
+   "dollar_volume_m": 627.2
+  },
+  {
+   "symbol": "UPS",
+   "name": "United Parcel Service, Inc.",
+   "momentum_12_1": 12.86,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 109.63,
+   "currency": "USD",
+   "ret_1m": -2.51,
+   "dollar_volume_m": 627.6
+  },
+  {
+   "symbol": "ICE",
+   "name": "Intercontinental Exchange, Inc.",
+   "momentum_12_1": 12.6,
+   "sources": [
+    "reddit"
+   ],
+   "price": 180.04,
+   "currency": "USD",
+   "ret_1m": -0.3,
+   "dollar_volume_m": 575.6
+  },
+  {
+   "symbol": "FFH.TO",
+   "name": "Fairfax Financial Holdings Limited",
+   "momentum_12_1": 12.53,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 2802.5,
+   "currency": "CAD",
+   "ret_1m": 1.84,
+   "dollar_volume_m": 174.6
+  },
+  {
+   "symbol": "NSC",
+   "name": "Norfolk Southern Corporation",
+   "momentum_12_1": 12.34,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 320.57,
+   "currency": "USD",
+   "ret_1m": -3.03,
+   "dollar_volume_m": 380.5
+  },
+  {
+   "symbol": "PTC",
+   "name": "PTC Inc.",
+   "momentum_12_1": 11.66,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 196.2,
+   "currency": "USD",
+   "ret_1m": 0.03,
+   "dollar_volume_m": 279.9
+  },
+  {
+   "symbol": "YUM",
+   "name": "Yum! Brands, Inc.",
+   "momentum_12_1": 11.34,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 169.13,
+   "currency": "USD",
+   "ret_1m": 5.57,
+   "dollar_volume_m": 282.6
+  },
+  {
+   "symbol": "GEN",
+   "name": "Gen Digital Inc.",
+   "momentum_12_1": 11.3,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 31.32,
+   "currency": "USD",
+   "ret_1m": 2.22,
+   "dollar_volume_m": 291.7
+  },
+  {
+   "symbol": "EMA.TO",
+   "name": "Emera Incorporated",
+   "momentum_12_1": 11.27,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 74.35,
+   "currency": "CAD",
+   "ret_1m": 2.79,
+   "dollar_volume_m": 111.3
+  },
+  {
+   "symbol": "WMT",
+   "name": "Walmart Inc.",
+   "momentum_12_1": 11.03,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 124.17,
+   "currency": "USD",
+   "ret_1m": -1.19,
+   "dollar_volume_m": 3025.0
+  },
+  {
+   "symbol": "QSR.TO",
+   "name": "Restaurant Brands International Inc.",
+   "momentum_12_1": 10.3,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 114.77,
+   "currency": "CAD",
+   "ret_1m": 6.58,
+   "dollar_volume_m": 109.5
+  },
+  {
+   "symbol": "RL",
+   "name": "Ralph Lauren Corporation",
+   "momentum_12_1": 10.17,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 390.64,
+   "currency": "USD",
+   "ret_1m": -0.87,
+   "dollar_volume_m": 250.2
+  },
+  {
+   "symbol": "GM",
+   "name": "General Motors Company",
+   "momentum_12_1": 10.03,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 84.13,
+   "currency": "USD",
+   "ret_1m": -5.37,
+   "dollar_volume_m": 488.3
+  },
+  {
+   "symbol": "DOL.TO",
+   "name": "Dollarama Inc.",
+   "momentum_12_1": 9.95,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 222.97,
+   "currency": "CAD",
+   "ret_1m": 1.16,
+   "dollar_volume_m": 139.3
+  },
+  {
+   "symbol": "DIS",
+   "name": "The Walt Disney Company",
+   "momentum_12_1": 9.94,
+   "sources": [
+    "trending",
+    "reddit"
+   ],
+   "price": 131.7,
+   "currency": "USD",
+   "ret_1m": 10.07,
+   "dollar_volume_m": 1633.3
+  },
+  {
+   "symbol": "UAL",
+   "name": "United Airlines Holdings, Inc.",
+   "momentum_12_1": 9.87,
+   "sources": [
+    "screens"
+   ],
+   "price": 113.19,
+   "currency": "USD",
+   "ret_1m": -4.38,
+   "dollar_volume_m": 483.5
+  },
+  {
+   "symbol": "H.TO",
+   "name": "Hydro One Limited",
+   "momentum_12_1": 9.79,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 58.37,
+   "currency": "CAD",
+   "ret_1m": 2.26,
+   "dollar_volume_m": 146.8
+  },
+  {
+   "symbol": "ULTA",
+   "name": "Ulta Beauty, Inc.",
+   "momentum_12_1": 9.72,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 637.04,
+   "currency": "USD",
+   "ret_1m": -3.34,
+   "dollar_volume_m": 378.5
+  },
+  {
+   "symbol": "DG",
+   "name": "Dollar General Corporation",
+   "momentum_12_1": 9.17,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 138.26,
+   "currency": "USD",
+   "ret_1m": 0.6,
+   "dollar_volume_m": 379.1
+  },
+  {
+   "symbol": "SHW",
+   "name": "The Sherwin-Williams Company",
+   "momentum_12_1": 9.04,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 351.96,
+   "currency": "USD",
+   "ret_1m": -1.07,
+   "dollar_volume_m": 647.6
+  },
+  {
+   "symbol": "SOLV",
+   "name": "Solventum Corporation",
+   "momentum_12_1": 8.21,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 83.65,
+   "currency": "USD",
+   "ret_1m": -5.61,
+   "dollar_volume_m": 82.9
+  },
+  {
+   "symbol": "ROP",
+   "name": "Roper Technologies, Inc.",
+   "momentum_12_1": 8.01,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 467.47,
+   "currency": "USD",
+   "ret_1m": -2.14,
+   "dollar_volume_m": 339.1
+  },
+  {
+   "symbol": "HCA",
+   "name": "HCA Healthcare, Inc.",
+   "momentum_12_1": 7.96,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 481.3,
+   "currency": "USD",
+   "ret_1m": -4.89,
+   "dollar_volume_m": 619.4
+  },
+  {
+   "symbol": "CMG",
+   "name": "Chipotle Mexican Grill, Inc.",
+   "momentum_12_1": 7.95,
+   "sources": [
+    "reddit"
+   ],
+   "price": 40.01,
+   "currency": "USD",
+   "ret_1m": 9.2,
+   "dollar_volume_m": 526.6
+  },
+  {
+   "symbol": "BEP-UN.TO",
+   "name": "Brookfield Renewable Partners L.P.",
+   "momentum_12_1": 7.74,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 48.27,
+   "currency": "CAD",
+   "ret_1m": 14.44,
+   "dollar_volume_m": 16.6
+  },
+  {
+   "symbol": "GD",
+   "name": "General Dynamics Corporation",
+   "momentum_12_1": 7.3,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 372.24,
+   "currency": "USD",
+   "ret_1m": 1.37,
+   "dollar_volume_m": 349.2
+  },
+  {
+   "symbol": "MCO",
+   "name": "Moody's Corporation",
+   "momentum_12_1": 7.29,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 474.99,
+   "currency": "USD",
+   "ret_1m": -7.76,
+   "dollar_volume_m": 360.2
+  },
+  {
+   "symbol": "VMRK",
+   "name": "Vivmark Residential",
+   "momentum_12_1": 6.53,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 66.17,
+   "currency": "USD",
+   "ret_1m": 2.38,
+   "dollar_volume_m": 357.9
+  },
+  {
+   "symbol": "AVY",
+   "name": "Avery Dennison Corporation",
+   "momentum_12_1": 6.26,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 181.7,
+   "currency": "USD",
+   "ret_1m": -3.44,
+   "dollar_volume_m": 99.6
+  },
+  {
+   "symbol": "WTW",
+   "name": "Willis Towers Watson Public Limited Company",
+   "momentum_12_1": 6.09,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 350.25,
+   "currency": "USD",
+   "ret_1m": 4.81,
+   "dollar_volume_m": 195.9
+  },
+  {
+   "symbol": "DSG.TO",
+   "name": "The Descartes Systems Group Inc.",
+   "momentum_12_1": 5.78,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 125.77,
+   "currency": "CAD",
+   "ret_1m": -7.68,
+   "dollar_volume_m": 36.2
+  },
+  {
+   "symbol": "AMT",
+   "name": "American Tower Corporation",
+   "momentum_12_1": 5.54,
+   "sources": [
+    "reddit"
+   ],
+   "price": 189.2,
+   "currency": "USD",
+   "ret_1m": -0.55,
+   "dollar_volume_m": 442.6
+  },
+  {
+   "symbol": "KMB",
+   "name": "Kimberly-Clark Corporation",
+   "momentum_12_1": 5.54,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 104.65,
+   "currency": "USD",
+   "ret_1m": -3.87,
+   "dollar_volume_m": 625.6
+  },
+  {
+   "symbol": "CSU.TO",
+   "name": "Constellation Software Inc.",
+   "momentum_12_1": 5.49,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 2947.3,
+   "currency": "CAD",
+   "ret_1m": -15.72,
+   "dollar_volume_m": 225.7
+  },
+  {
+   "symbol": "IR",
+   "name": "Ingersoll Rand Inc.",
+   "momentum_12_1": 5.06,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 85.06,
+   "currency": "USD",
+   "ret_1m": -0.02,
+   "dollar_volume_m": 319.9
+  },
+  {
+   "symbol": "PGR",
+   "name": "The Progressive Corporation",
+   "momentum_12_1": 4.81,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 223.23,
+   "currency": "USD",
+   "ret_1m": -4.41,
+   "dollar_volume_m": 549.1
+  },
+  {
+   "symbol": "EL",
+   "name": "The Est\u00e9e Lauder Companies Inc.",
+   "momentum_12_1": 4.7,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 109.16,
+   "currency": "USD",
+   "ret_1m": -2.82,
+   "dollar_volume_m": 400.9
+  },
+  {
+   "symbol": "CLX",
+   "name": "The Clorox Company",
+   "momentum_12_1": 4.23,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 113.39,
+   "currency": "USD",
+   "ret_1m": 6.11,
+   "dollar_volume_m": 243.9
+  },
+  {
+   "symbol": "TSN",
+   "name": "Tyson Foods, Inc.",
+   "momentum_12_1": 3.82,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 62.74,
+   "currency": "USD",
+   "ret_1m": 4.79,
+   "dollar_volume_m": 284.8
+  },
+  {
+   "symbol": "CAE.TO",
+   "name": "CAE Inc.",
+   "momentum_12_1": 3.24,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 42.16,
+   "currency": "CAD",
+   "ret_1m": 4.9,
+   "dollar_volume_m": 43.3
+  },
+  {
+   "symbol": "COR",
+   "name": "Cencora, Inc.",
+   "momentum_12_1": 2.67,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 361.72,
+   "currency": "USD",
+   "ret_1m": 3.38,
+   "dollar_volume_m": 462.4
+  },
+  {
+   "symbol": "PAYX",
+   "name": "Paychex, Inc.",
+   "momentum_12_1": 2.21,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 110.62,
+   "currency": "USD",
+   "ret_1m": -4.12,
+   "dollar_volume_m": 245.2
+  },
+  {
+   "symbol": "SPGI",
+   "name": "S&P Global Inc.",
+   "momentum_12_1": 2.21,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 459.89,
+   "currency": "USD",
+   "ret_1m": -3.2,
+   "dollar_volume_m": 619.8
+  },
+  {
+   "symbol": "DHR",
+   "name": "Danaher Corporation",
+   "momentum_12_1": 2.13,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 222.37,
+   "currency": "USD",
+   "ret_1m": -5.5,
+   "dollar_volume_m": 694.8
+  },
+  {
+   "symbol": "TKO",
+   "name": "TKO Group Holdings, Inc.",
+   "momentum_12_1": 1.3,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 214.55,
+   "currency": "USD",
+   "ret_1m": 7.54,
+   "dollar_volume_m": 228.0
+  },
+  {
+   "symbol": "PHM",
+   "name": "PulteGroup, Inc.",
+   "momentum_12_1": 1.25,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 123.96,
+   "currency": "USD",
+   "ret_1m": -4.28,
+   "dollar_volume_m": 232.1
+  },
+  {
+   "symbol": "MDT",
+   "name": "Medtronic plc",
+   "momentum_12_1": 0.83,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 91.3,
+   "currency": "USD",
+   "ret_1m": -10.15,
+   "dollar_volume_m": 846.8
+  },
+  {
+   "symbol": "IDXX",
+   "name": "IDEXX Laboratories, Inc.",
+   "momentum_12_1": 0.11,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 710.58,
+   "currency": "USD",
+   "ret_1m": 1.14,
+   "dollar_volume_m": 347.5
+  },
+  {
+   "symbol": "HD",
+   "name": "The Home Depot, Inc.",
+   "momentum_12_1": 0.05,
+   "sources": [
+    "reddit"
+   ],
+   "price": 346.02,
+   "currency": "USD",
+   "ret_1m": -1.51,
+   "dollar_volume_m": 1738.3
+  },
+  {
+   "symbol": "MRU.TO",
+   "name": "Metro Inc.",
+   "momentum_12_1": -0.04,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 94.56,
+   "currency": "CAD",
+   "ret_1m": -4.09,
+   "dollar_volume_m": 55.0
+  },
+  {
+   "symbol": "IFC.TO",
+   "name": "Intact Financial Corporation",
+   "momentum_12_1": -0.23,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 278.94,
+   "currency": "CAD",
+   "ret_1m": -0.4,
+   "dollar_volume_m": 116.6
+  },
+  {
+   "symbol": "KHC",
+   "name": "The Kraft Heinz Company",
+   "momentum_12_1": -0.34,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 24.57,
+   "currency": "USD",
+   "ret_1m": 1.24,
+   "dollar_volume_m": 432.3
+  },
+  {
+   "symbol": "BF-B",
+   "name": "Brown-Forman Corporation",
+   "momentum_12_1": -0.92,
+   "sources": [
+    "screens"
+   ],
+   "price": 28.84,
+   "currency": "USD",
+   "ret_1m": -4.19,
+   "dollar_volume_m": 76.9
+  },
+  {
+   "symbol": "STE",
+   "name": "STERIS plc",
+   "momentum_12_1": -0.99,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 251.33,
+   "currency": "USD",
+   "ret_1m": -1.93,
+   "dollar_volume_m": 188.9
+  },
+  {
+   "symbol": "ERIE",
+   "name": "Erie Indemnity Company",
+   "momentum_12_1": -1.03,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 267.88,
+   "currency": "USD",
+   "ret_1m": -1.58,
+   "dollar_volume_m": 39.4
+  },
+  {
+   "symbol": "AQN.TO",
+   "name": "Algonquin Power & Utilities Corp.",
+   "momentum_12_1": -1.37,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 8.23,
+   "currency": "CAD",
+   "ret_1m": 4.18,
+   "dollar_volume_m": 25.9
+  },
+  {
+   "symbol": "CCI",
+   "name": "Crown Castle Inc.",
+   "momentum_12_1": -1.75,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 85.61,
+   "currency": "USD",
+   "ret_1m": -3.87,
+   "dollar_volume_m": 260.4
+  },
+  {
+   "symbol": "NCLH",
+   "name": "Norwegian Cruise Line Holdings Ltd.",
+   "momentum_12_1": -2.18,
+   "sources": [
+    "screens"
+   ],
+   "price": 19.09,
+   "currency": "USD",
+   "ret_1m": 1.43,
+   "dollar_volume_m": 274.4
+  },
+  {
+   "symbol": "GEHC",
+   "name": "GE HealthCare Technologies Inc.",
+   "momentum_12_1": -2.21,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 78.41,
+   "currency": "USD",
+   "ret_1m": -5.07,
+   "dollar_volume_m": 250.5
+  },
+  {
+   "symbol": "PYPL",
+   "name": "PayPal Holdings, Inc.",
+   "momentum_12_1": -2.74,
+   "sources": [
+    "reddit"
+   ],
+   "price": 55.49,
+   "currency": "USD",
+   "ret_1m": -6.71,
+   "dollar_volume_m": 561.9
+  },
+  {
+   "symbol": "STZ",
+   "name": "Constellation Brands, Inc.",
+   "momentum_12_1": -2.96,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 143.57,
+   "currency": "USD",
+   "ret_1m": -0.38,
+   "dollar_volume_m": 261.2
+  },
+  {
+   "symbol": "CMCSA",
+   "name": "Comcast Corporation",
+   "momentum_12_1": -3.21,
+   "sources": [
+    "screens",
+    "news"
+   ],
+   "price": 26.38,
+   "currency": "USD",
+   "ret_1m": 5.44,
+   "dollar_volume_m": 768.8
+  },
+  {
+   "symbol": "META",
+   "name": "Meta Platforms, Inc.",
+   "momentum_12_1": -3.29,
+   "sources": [
+    "trending",
+    "screens",
+    "fool",
+    "reddit"
+   ],
+   "price": 687.34,
+   "currency": "USD",
+   "ret_1m": 9.32,
+   "dollar_volume_m": 9567.6
+  },
+  {
+   "symbol": "ORLY",
+   "name": "O'Reilly Automotive, Inc.",
+   "momentum_12_1": -3.31,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 90.59,
+   "currency": "USD",
+   "ret_1m": 0.06,
+   "dollar_volume_m": 572.4
+  },
+  {
+   "symbol": "VRSK",
+   "name": "Verisk Analytics, Inc.",
+   "momentum_12_1": -3.96,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 211.05,
+   "currency": "USD",
+   "ret_1m": 2.46,
+   "dollar_volume_m": 344.5
+  },
+  {
+   "symbol": "VMC",
+   "name": "Vulcan Materials Company",
+   "momentum_12_1": -4.18,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 288.11,
+   "currency": "USD",
+   "ret_1m": 1.32,
+   "dollar_volume_m": 328.3
+  },
+  {
+   "symbol": "FOX",
+   "name": "Fox Corporation",
+   "momentum_12_1": -4.41,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 63.19,
+   "currency": "USD",
+   "ret_1m": 4.22,
+   "dollar_volume_m": 64.0
+  },
+  {
+   "symbol": "TDG",
+   "name": "TransDigm Group Incorporated",
+   "momentum_12_1": -4.44,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 1285.67,
+   "currency": "USD",
+   "ret_1m": 3.27,
+   "dollar_volume_m": 421.1
+  },
+  {
+   "symbol": "BAM.TO",
+   "name": "Brookfield Asset Management Ltd.",
+   "momentum_12_1": -4.56,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 73.67,
+   "currency": "CAD",
+   "ret_1m": 0.52,
+   "dollar_volume_m": 155.8
+  },
+  {
+   "symbol": "AOS",
+   "name": "A. O. Smith Corporation",
+   "momentum_12_1": -4.87,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 64.28,
+   "currency": "USD",
+   "ret_1m": -0.51,
+   "dollar_volume_m": 78.5
+  },
+  {
+   "symbol": "RMD",
+   "name": "ResMed Inc.",
+   "momentum_12_1": -5.16,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 237.14,
+   "currency": "USD",
+   "ret_1m": -0.58,
+   "dollar_volume_m": 254.6
+  },
+  {
+   "symbol": "FOXA",
+   "name": "Fox Corporation",
+   "momentum_12_1": -5.24,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 70.47,
+   "currency": "USD",
+   "ret_1m": 3.66,
+   "dollar_volume_m": 395.5
+  },
+  {
+   "symbol": "RCI-B.TO",
+   "name": "Rogers Communications Inc.",
+   "momentum_12_1": -5.35,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 52.19,
+   "currency": "CAD",
+   "ret_1m": 11.37,
+   "dollar_volume_m": 135.1
+  },
+  {
+   "symbol": "GPC",
+   "name": "Genuine Parts Company",
+   "momentum_12_1": -5.71,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 121.91,
+   "currency": "USD",
+   "ret_1m": -1.49,
+   "dollar_volume_m": 136.4
+  },
+  {
+   "symbol": "LOW",
+   "name": "Lowe's Companies, Inc.",
+   "momentum_12_1": -5.94,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 228.63,
+   "currency": "USD",
+   "ret_1m": -1.28,
+   "dollar_volume_m": 736.0
+  },
+  {
+   "symbol": "TTWO",
+   "name": "Take-Two Interactive Software, Inc.",
+   "momentum_12_1": -5.97,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 231.96,
+   "currency": "USD",
+   "ret_1m": 0.28,
+   "dollar_volume_m": 1121.3
+  },
+  {
+   "symbol": "GIB-A.TO",
+   "name": "CGI Inc.",
+   "momentum_12_1": -6.08,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 121.57,
+   "currency": "CAD",
+   "ret_1m": 4.07,
+   "dollar_volume_m": 76.7
+  },
+  {
+   "symbol": "TYL",
+   "name": "Tyler Technologies, Inc.",
+   "momentum_12_1": -6.65,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 413.63,
+   "currency": "USD",
+   "ret_1m": -2.79,
+   "dollar_volume_m": 239.5
+  },
+  {
+   "symbol": "ACN",
+   "name": "Accenture plc",
+   "momentum_12_1": -6.82,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 238.93,
+   "currency": "USD",
+   "ret_1m": -5.81,
+   "dollar_volume_m": 1086.0
+  },
+  {
+   "symbol": "BRO",
+   "name": "Brown & Brown, Inc.",
+   "momentum_12_1": -7.9,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 73.1,
+   "currency": "USD",
+   "ret_1m": 2.4,
+   "dollar_volume_m": 165.3
+  },
+  {
+   "symbol": "PLTR",
+   "name": "Palantir Technologies Inc.",
+   "momentum_12_1": -8.25,
+   "sources": [
+    "screens"
+   ],
+   "price": 179.83,
+   "currency": "USD",
+   "ret_1m": 4.31,
+   "dollar_volume_m": 3389.0
+  },
+  {
+   "symbol": "BN.TO",
+   "name": "Brookfield Corporation Ltd.",
+   "momentum_12_1": -9.32,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 59.79,
+   "currency": "CAD",
+   "ret_1m": 0.81,
+   "dollar_volume_m": 174.3
+  },
+  {
+   "symbol": "BXP",
+   "name": "BXP, Inc.",
+   "momentum_12_1": -9.81,
+   "sources": [
+    "screens"
+   ],
+   "price": 63.02,
+   "currency": "USD",
+   "ret_1m": -0.66,
+   "dollar_volume_m": 71.7
+  },
+  {
+   "symbol": "SHOP.TO",
+   "name": "Shopify Inc.",
+   "momentum_12_1": -9.93,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 231.45,
+   "currency": "CAD",
+   "ret_1m": 10.52,
+   "dollar_volume_m": 383.1
+  },
+  {
+   "symbol": "ABT",
+   "name": "Abbott Laboratories",
+   "momentum_12_1": -10.82,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 104.1,
+   "currency": "USD",
+   "ret_1m": -4.75,
+   "dollar_volume_m": 736.6
+  },
+  {
+   "symbol": "GDDY",
+   "name": "GoDaddy Inc.",
+   "momentum_12_1": -11.5,
+   "sources": [
+    "screens"
+   ],
+   "price": 102.85,
+   "currency": "USD",
+   "ret_1m": -9.42,
+   "dollar_volume_m": 266.2
+  },
+  {
+   "symbol": "MCD",
+   "name": "McDonald's Corporation",
+   "momentum_12_1": -11.5,
+   "sources": [
+    "reddit"
+   ],
+   "price": 283.78,
+   "currency": "USD",
+   "ret_1m": 3.27,
+   "dollar_volume_m": 1225.4
+  },
+  {
+   "symbol": "UHS",
+   "name": "Universal Health Services, Inc.",
+   "momentum_12_1": -11.71,
+   "sources": [
+    "screens"
+   ],
+   "price": 178.02,
+   "currency": "USD",
+   "ret_1m": -9.53,
+   "dollar_volume_m": 114.9
+  },
+  {
+   "symbol": "EFX",
+   "name": "Equifax Inc.",
+   "momentum_12_1": -12.44,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 175.83,
+   "currency": "USD",
+   "ret_1m": -6.68,
+   "dollar_volume_m": 208.4
+  },
+  {
+   "symbol": "WDAY",
+   "name": "Workday, Inc.",
+   "momentum_12_1": -14.19,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 163.99,
+   "currency": "USD",
+   "ret_1m": -14.21,
+   "dollar_volume_m": 434.2
+  },
+  {
+   "symbol": "BR",
+   "name": "Broadridge Financial Solutions, Inc.",
+   "momentum_12_1": -15.01,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 196.97,
+   "currency": "USD",
+   "ret_1m": 2.14,
+   "dollar_volume_m": 237.8
+  },
+  {
+   "symbol": "MLM",
+   "name": "Martin Marietta Materials, Inc.",
+   "momentum_12_1": -15.92,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 561.0,
+   "currency": "USD",
+   "ret_1m": 7.03,
+   "dollar_volume_m": 437.3
+  },
+  {
+   "symbol": "IT",
+   "name": "Gartner, Inc.",
+   "momentum_12_1": -16.4,
+   "sources": [
+    "reddit"
+   ],
+   "price": 178.99,
+   "currency": "USD",
+   "ret_1m": -7.26,
+   "dollar_volume_m": 162.4
+  },
+  {
+   "symbol": "CPRT",
+   "name": "Copart, Inc.",
+   "momentum_12_1": -17.91,
+   "sources": [
+    "reddit"
+   ],
+   "price": 32.02,
+   "currency": "USD",
+   "ret_1m": -0.47,
+   "dollar_volume_m": 380.7
+  },
+  {
+   "symbol": "STN.TO",
+   "name": "Stantec Inc.",
+   "momentum_12_1": -18.17,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 128.92,
+   "currency": "CAD",
+   "ret_1m": 20.05,
+   "dollar_volume_m": 76.5
+  },
+  {
+   "symbol": "IBM",
+   "name": "International Business Machines Corporation",
+   "momentum_12_1": -20.61,
+   "sources": [
+    "news",
+    "reddit"
+   ],
+   "price": 275.3,
+   "currency": "USD",
+   "ret_1m": 10.91,
+   "dollar_volume_m": 1584.3
+  },
+  {
+   "symbol": "CVNA",
+   "name": "Carvana Co.",
+   "momentum_12_1": -21.02,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 77.97,
+   "currency": "USD",
+   "ret_1m": 5.55,
+   "dollar_volume_m": 585.3
+  },
+  {
+   "symbol": "DPZ",
+   "name": "Domino's Pizza, Inc.",
+   "momentum_12_1": -21.55,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 368.7,
+   "currency": "USD",
+   "ret_1m": 12.2,
+   "dollar_volume_m": 219.9
+  },
+  {
+   "symbol": "CTSH",
+   "name": "Cognizant Technology Solutions Corporation",
+   "momentum_12_1": -22.58,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 61.42,
+   "currency": "USD",
+   "ret_1m": -4.67,
+   "dollar_volume_m": 308.8
+  },
+  {
+   "symbol": "ARES",
+   "name": "Ares Management Corporation",
+   "momentum_12_1": -22.66,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 129.74,
+   "currency": "USD",
+   "ret_1m": -5.91,
+   "dollar_volume_m": 246.3
+  },
+  {
+   "symbol": "WSP.TO",
+   "name": "WSP Global Inc.",
+   "momentum_12_1": -23.64,
+   "sources": [
+    "listed_tsx"
+   ],
+   "price": 202.99,
+   "currency": "CAD",
+   "ret_1m": 10.12,
+   "dollar_volume_m": 108.8
+  },
+  {
+   "symbol": "LDOS",
+   "name": "Leidos Holdings, Inc.",
+   "momentum_12_1": -28.9,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 141.58,
+   "currency": "USD",
+   "ret_1m": 5.74,
+   "dollar_volume_m": 145.6
+  },
+  {
+   "symbol": "CHTR",
+   "name": "Charter Communications, Inc.",
+   "momentum_12_1": -36.09,
+   "sources": [
+    "screens",
+    "reddit"
+   ],
+   "price": 175.76,
+   "currency": "USD",
+   "ret_1m": 28.94,
+   "dollar_volume_m": 528.1
+  },
+  {
+   "symbol": "APP",
+   "name": "AppLovin Corporation",
+   "momentum_12_1": -42.44,
+   "sources": [
+    "listed_us"
+   ],
+   "price": 448.53,
+   "currency": "USD",
+   "ret_1m": 10.81,
+   "dollar_volume_m": 1978.4
+  }
+ ],
+ "note": "Leads, not advice: liquid, above the 200-day average, ranked by 12-1 month momentum."
+}
