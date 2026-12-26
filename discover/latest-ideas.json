@@ -1,8 +1,8 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "deep": true,
- "candidates": 9590,
- "passed": 1278,
+ "candidates": 9583,
+ "passed": 1275,
  "no_data": 28,
  "ideas": [
   {
@@ -22,7 +22,6 @@
    "name": "Moderna, Inc.",
    "momentum_12_1": 604.16,
    "sources": [
-    "trending",
     "reddit"
    ],
    "price": 250.86,
@@ -71,7 +70,7 @@
    "name": "SELLAS Life Sciences Group, Inc.",
    "momentum_12_1": 378.37,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 10.28,
    "currency": "USD",
@@ -659,7 +658,7 @@
    "name": "Okta, Inc.",
    "momentum_12_1": 122.45,
    "sources": [
-    "listed_us"
+    "trending"
    ],
    "price": 230.47,
    "currency": "USD",
@@ -887,8 +886,7 @@
    "name": "BlackBerry Limited",
    "momentum_12_1": 110.25,
    "sources": [
-    "screens",
-    "reddit"
+    "screens"
    ],
    "price": 13.06,
    "currency": "USD",
@@ -1215,7 +1213,6 @@
    "name": "Moderna, Inc.",
    "momentum_12_1": 604.16,
    "sources": [
-    "trending",
     "reddit"
    ],
    "price": 250.86,
@@ -1313,7 +1310,7 @@
    "name": "CrowdStrike Holdings, Inc.",
    "momentum_12_1": 76.15,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 259.64,
    "currency": "USD",
@@ -1373,7 +1370,7 @@
    "name": "Centene Corporation",
    "momentum_12_1": 62.5,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 64.35,
    "currency": "USD",
@@ -1518,7 +1515,7 @@
    "name": "ConocoPhillips",
    "momentum_12_1": 45.19,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 136.24,
    "currency": "USD",
@@ -1615,7 +1612,6 @@
    "name": "Generac Holdings Inc.",
    "momentum_12_1": 41.82,
    "sources": [
-    "trending",
     "screens"
    ],
    "price": 239.55,
@@ -1664,7 +1660,6 @@
    "name": "The Coca-Cola Company",
    "momentum_12_1": 39.73,
    "sources": [
-    "trending",
     "screens",
     "reddit"
    ],
@@ -1702,7 +1697,7 @@
    "name": "Chevron Corporation",
    "momentum_12_1": 38.68,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 209.73,
    "currency": "USD",
@@ -1799,7 +1794,7 @@
    "name": "Cardinal Health, Inc.",
    "momentum_12_1": 34.86,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 278.85,
    "currency": "USD",
@@ -1823,7 +1818,7 @@
    "name": "Johnson & Johnson",
    "momentum_12_1": 34.34,
    "sources": [
-    "listed_us"
+    "trending"
    ],
    "price": 257.76,
    "currency": "USD",
@@ -1919,7 +1914,7 @@
    "name": "ExxonMobil Holdings Corporation",
    "momentum_12_1": 32.49,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 160.16,
    "currency": "USD",
@@ -1955,7 +1950,7 @@
    "name": "Deere & Company",
    "momentum_12_1": 31.64,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 641.24,
    "currency": "USD",
@@ -1967,6 +1962,7 @@
    "name": "Eli Lilly and Company",
    "momentum_12_1": 31.35,
    "sources": [
+    "trending",
     "reddit"
    ],
    "price": 1349.81,
@@ -2015,7 +2011,7 @@
    "name": "McKesson Corporation",
    "momentum_12_1": 30.56,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 1092.86,
    "currency": "USD",
@@ -2199,6 +2195,7 @@
    "name": "Costco Wholesale Corporation",
    "momentum_12_1": 27.71,
    "sources": [
+    "trending",
     "reddit"
    ],
    "price": 1051.81,
@@ -2259,7 +2256,6 @@
    "name": "Altria Group, Inc.",
    "momentum_12_1": 27.35,
    "sources": [
-    "trending",
     "reddit"
    ],
    "price": 77.42,
@@ -2296,7 +2292,7 @@
    "name": "Starbucks Corporation",
    "momentum_12_1": 26.86,
    "sources": [
-    "trending"
+    "listed_us"
    ],
    "price": 106.66,
    "currency": "USD",
@@ -2368,7 +2364,7 @@
    "name": "Regeneron Pharmaceuticals, Inc.",
    "momentum_12_1": 25.72,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 1049.51,
    "currency": "USD",
@@ -2597,7 +2593,8 @@
    "name": "HP Inc.",
    "momentum_12_1": 21.84,
    "sources": [
-    "screens"
+    "screens",
+    "reddit"
    ],
    "price": 32.94,
    "currency": "USD",
@@ -2633,7 +2630,7 @@
    "name": "Lockheed Martin Corporation",
    "momentum_12_1": 21.58,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 624.79,
    "currency": "USD",
@@ -2693,7 +2690,6 @@
    "name": "Cisco Systems, Inc.",
    "momentum_12_1": 20.47,
    "sources": [
-    "trending",
     "screens",
     "reddit"
    ],
@@ -2719,7 +2715,7 @@
    "name": "The Procter & Gamble Company",
    "momentum_12_1": 20.45,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 176.49,
    "currency": "USD",
@@ -2779,7 +2775,7 @@
    "name": "Chubb Limited",
    "momentum_12_1": 19.81,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 362.98,
    "currency": "USD",
@@ -2888,7 +2884,7 @@
    "name": "Cintas Corporation",
    "momentum_12_1": 18.41,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 228.32,
    "currency": "USD",
@@ -2948,7 +2944,8 @@
    "name": "Verizon Communications Inc.",
    "momentum_12_1": 18.13,
    "sources": [
-    "screens"
+    "screens",
+    "reddit"
    ],
    "price": 51.29,
    "currency": "USD",
@@ -2960,7 +2957,7 @@
    "name": "Visa Inc.",
    "momentum_12_1": 17.94,
    "sources": [
-    "trending"
+    "listed_us"
    ],
    "price": 447.41,
    "currency": "USD",
@@ -3308,7 +3305,6 @@
    "name": "Mastercard Incorporated",
    "momentum_12_1": 12.33,
    "sources": [
-    "trending",
     "reddit"
    ],
    "price": 685.49,
@@ -3453,7 +3449,7 @@
    "name": "United Parcel Service, Inc.",
    "momentum_12_1": 10.62,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 115.13,
    "currency": "USD",
@@ -3465,7 +3461,7 @@
    "name": "The Williams Companies, Inc.",
    "momentum_12_1": 10.46,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 74.81,
    "currency": "USD",
@@ -3537,7 +3533,7 @@
    "name": "Honeywell International Inc.",
    "momentum_12_1": 9.65,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 234.48,
    "currency": "USD",
@@ -3561,7 +3557,7 @@
    "name": "Ralph Lauren Corporation",
    "momentum_12_1": 9.55,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 380.82,
    "currency": "USD",
@@ -3791,7 +3787,7 @@
    "name": "The Kraft Heinz Company",
    "momentum_12_1": 7.89,
    "sources": [
-    "trending"
+    "listed_us"
    ],
    "price": 24.57,
    "currency": "USD",
@@ -3911,7 +3907,7 @@
    "name": "RTX Corporation",
    "momentum_12_1": 5.15,
    "sources": [
-    "listed_us"
+    "trending"
    ],
    "price": 211.38,
    "currency": "USD",
@@ -3923,7 +3919,7 @@
    "name": "American Tower Corporation",
    "momentum_12_1": 4.76,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 204.29,
    "currency": "USD",
@@ -4129,7 +4125,7 @@
    "name": "Ingersoll Rand Inc.",
    "momentum_12_1": 1.82,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 85.41,
    "currency": "USD",
@@ -4177,7 +4173,7 @@
    "name": "Paychex, Inc.",
    "momentum_12_1": 0.87,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 112.92,
    "currency": "USD",
@@ -4441,7 +4437,7 @@
    "name": "Lowe's Companies, Inc.",
    "momentum_12_1": -4.59,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 219.4,
    "currency": "USD",
@@ -4465,7 +4461,7 @@
    "name": "Northrop Grumman Corporation",
    "momentum_12_1": -5.03,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 582.24,
    "currency": "USD",
@@ -4489,7 +4485,7 @@
    "name": "Crown Castle Inc.",
    "momentum_12_1": -5.39,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 91.89,
    "currency": "USD",
@@ -5034,7 +5030,7 @@
    "name": "Vistra Corp.",
    "momentum_12_1": -25.33,
    "sources": [
-    "listed_us"
+    "trending"
    ],
    "price": 148.74,
    "currency": "USD",
