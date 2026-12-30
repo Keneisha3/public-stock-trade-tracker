@@ -639,6 +639,18 @@
    "Dual momentum (single strongest fund)": 83.6,
    "Nasdaq 100 (QQQ)": 99.13,
    "S&P 500 (SPY)": 99.81
+  },
+  "2026-12-29": {
+   "Copycat consensus confirmed by the rule-based list, F4 (chosen)": 93.7,
+   "Copycat consensus: top 5 of 3+ famous investors (C7, main plan until 2026-10-22)": 93.7,
+   "70% Nasdaq 100 + 30% dual momentum, every 2 weeks (main plan until 2026-10-21)": 93.66,
+   "70% Nasdaq 100 + 30% dual momentum, monthly (previous plan)": 93.66,
+   "Copycat consensus: top 10 of 3+ famous investors (C4, upstream agent)": 95.91,
+   "Pelosi copy, watch only: hindsight check failed (P2)": 94.63,
+   "Congress leaders: buys of the 3 members with the best 2-year records (L6)": 100.61,
+   "Dual momentum (single strongest fund)": 82.16,
+   "Nasdaq 100 (QQQ)": 98.57,
+   "S&P 500 (SPY)": 99.51
   }
  },
  "earlier": [
@@ -855,7 +867,7 @@
    "updated": "2026-10-19"
   }
  ],
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "targets": {
   "Copycat consensus confirmed by the rule-based list, F4 (chosen)": {
    "AMZN": 0.2,
@@ -980,11 +992,9 @@
    "HY",
    "IHG",
    "LGIH",
-   "NVDA",
    "RYCEY",
    "SMPL",
-   "T",
-   "VZ"
+   "T"
   ],
   "Dual momentum (single strongest fund)": [
    "USO"
