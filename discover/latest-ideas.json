@@ -1,8 +1,8 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "deep": true,
- "candidates": 9603,
- "passed": 1113,
+ "candidates": 9592,
+ "passed": 1111,
  "no_data": 30,
  "ideas": [
   {
@@ -22,7 +22,7 @@
    "name": "Moderna, Inc.",
    "momentum_12_1": 684.37,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 255.01,
    "currency": "USD",
@@ -43,7 +43,7 @@
   },
   {
    "symbol": "SLGL",
-   "name": "Sol-Gel Technologies Ltd.",
+   "name": "Sol-Gel Therapeutics Ltd.",
    "momentum_12_1": 524.1,
    "sources": [
     "listed_us"
@@ -70,9 +70,7 @@
    "name": "SELLAS Life Sciences Group, Inc.",
    "momentum_12_1": 403.04,
    "sources": [
-    "trending",
-    "screens",
-    "reddit"
+    "screens"
    ],
    "price": 10.24,
    "currency": "USD",
@@ -341,7 +339,7 @@
    "price": 85.08,
    "currency": "CAD",
    "ret_1m": 8.7,
-   "dollar_volume_m": 23.3
+   "dollar_volume_m": 23.4
   },
   {
    "symbol": "XNCR",
@@ -505,7 +503,7 @@
    "name": "RingCentral, Inc.",
    "momentum_12_1": 139.87,
    "sources": [
-    "listed_us"
+    "screens"
    ],
    "price": 71.6,
    "currency": "USD",
@@ -842,6 +840,7 @@
    "name": "Valero Energy Corporation",
    "momentum_12_1": 113.16,
    "sources": [
+    "trending",
     "screens"
    ],
    "price": 378.55,
@@ -866,7 +865,7 @@
    "name": "Palo Alto Networks, Inc.",
    "momentum_12_1": 112.77,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 514.17,
    "currency": "USD",
@@ -970,6 +969,19 @@
    "dollar_volume_m": 12.6
   },
   {
+   "symbol": "USO",
+   "name": "United States Oil Fund, LP",
+   "momentum_12_1": 105.85,
+   "sources": [
+    "trending",
+    "reddit"
+   ],
+   "price": 136.25,
+   "currency": "USD",
+   "ret_1m": -5.09,
+   "dollar_volume_m": 316.3
+  },
+  {
    "symbol": "SG",
    "name": "Sweetgreen, Inc.",
    "momentum_12_1": 104.9,
@@ -986,7 +998,7 @@
    "name": "Quantum Corporation",
    "momentum_12_1": 104.3,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 22.85,
    "currency": "USD",
@@ -1178,7 +1190,7 @@
    "name": "CrowdStrike Holdings, Inc.",
    "momentum_12_1": 95.93,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 269.57,
    "currency": "USD",
@@ -1196,18 +1208,6 @@
    "currency": "CAD",
    "ret_1m": 3.49,
    "dollar_volume_m": 12.4
-  },
-  {
-   "symbol": "LILAK",
-   "name": "Liberty Latin America Ltd.",
-   "momentum_12_1": 95.02,
-   "sources": [
-    "listed_us"
-   ],
-   "price": 10.1,
-   "currency": "USD",
-   "ret_1m": 1.92,
-   "dollar_volume_m": 13.1
   }
  ],
  "large": [
@@ -1216,7 +1216,7 @@
    "name": "Moderna, Inc.",
    "momentum_12_1": 684.37,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 255.01,
    "currency": "USD",
@@ -1253,6 +1253,7 @@
    "name": "Valero Energy Corporation",
    "momentum_12_1": 113.16,
    "sources": [
+    "trending",
     "screens"
    ],
    "price": 378.55,
@@ -1265,7 +1266,7 @@
    "name": "Palo Alto Networks, Inc.",
    "momentum_12_1": 112.77,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 514.17,
    "currency": "USD",
@@ -1277,7 +1278,7 @@
    "name": "CrowdStrike Holdings, Inc.",
    "momentum_12_1": 95.93,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 269.57,
    "currency": "USD",
@@ -1457,7 +1458,7 @@
    "name": "Centene Corporation",
    "momentum_12_1": 54.89,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 64.34,
    "currency": "USD",
@@ -1505,7 +1506,7 @@
    "name": "Quanta Services, Inc.",
    "momentum_12_1": 52.15,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 659.3,
    "currency": "USD",
@@ -1517,7 +1518,7 @@
    "name": "Quest Diagnostics Incorporated",
    "momentum_12_1": 50.34,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 273.58,
    "currency": "USD",
@@ -1529,7 +1530,7 @@
    "name": "ConocoPhillips",
    "momentum_12_1": 48.77,
    "sources": [
-    "listed_us"
+    "trending"
    ],
    "price": 139.42,
    "currency": "USD",
@@ -1711,7 +1712,8 @@
    "momentum_12_1": 40.24,
    "sources": [
     "trending",
-    "screens"
+    "screens",
+    "reddit"
    ],
    "price": 215.87,
    "currency": "USD",
@@ -1740,7 +1742,7 @@
    "price": 93.45,
    "currency": "CAD",
    "ret_1m": -0.84,
-   "dollar_volume_m": 119.5
+   "dollar_volume_m": 119.6
   },
   {
    "symbol": "BDX",
@@ -1880,6 +1882,7 @@
    "momentum_12_1": 34.13,
    "sources": [
     "trending",
+    "screens",
     "reddit"
    ],
    "price": 93.24,
@@ -1905,7 +1908,8 @@
    "momentum_12_1": 33.99,
    "sources": [
     "trending",
-    "screens"
+    "screens",
+    "reddit"
    ],
    "price": 163.73,
    "currency": "USD",
@@ -2092,7 +2096,7 @@
    "price": 132.09,
    "currency": "CAD",
    "ret_1m": -1.02,
-   "dollar_volume_m": 216.9
+   "dollar_volume_m": 217.0
   },
   {
    "symbol": "SJM",
@@ -2111,6 +2115,7 @@
    "name": "Altria Group, Inc.",
    "momentum_12_1": 30.93,
    "sources": [
+    "trending",
     "reddit"
    ],
    "price": 76.61,
@@ -2176,7 +2181,7 @@
    "price": 364.83,
    "currency": "CAD",
    "ret_1m": -1.48,
-   "dollar_volume_m": 122.6
+   "dollar_volume_m": 122.7
   },
   {
    "symbol": "UNP",
@@ -2219,7 +2224,7 @@
    "name": "Welltower Inc.",
    "momentum_12_1": 28.72,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 257.01,
    "currency": "USD",
@@ -2269,7 +2274,7 @@
    "name": "Starbucks Corporation",
    "momentum_12_1": 28.4,
    "sources": [
-    "trending"
+    "reddit"
    ],
    "price": 105.71,
    "currency": "USD",
@@ -2462,6 +2467,7 @@
    "name": "Costco Wholesale Corporation",
    "momentum_12_1": 24.42,
    "sources": [
+    "trending",
     "reddit"
    ],
    "price": 1051.37,
@@ -2510,7 +2516,7 @@
    "name": "AbbVie Inc.",
    "momentum_12_1": 23.98,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 290.78,
    "currency": "USD",
@@ -2570,6 +2576,7 @@
    "name": "Lockheed Martin Corporation",
    "momentum_12_1": 22.8,
    "sources": [
+    "trending",
     "reddit"
    ],
    "price": 628.87,
@@ -2647,7 +2654,7 @@
    "price": 64.8,
    "currency": "CAD",
    "ret_1m": 3.25,
-   "dollar_volume_m": 39.7
+   "dollar_volume_m": 39.8
   },
   {
    "symbol": "MFC.TO",
@@ -2659,7 +2666,7 @@
    "price": 58.24,
    "currency": "CAD",
    "ret_1m": -4.04,
-   "dollar_volume_m": 314.2
+   "dollar_volume_m": 314.3
   },
   {
    "symbol": "FTV",
@@ -2811,7 +2818,7 @@
    "name": "Chubb Limited",
    "momentum_12_1": 18.95,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 363.74,
    "currency": "USD",
@@ -2840,7 +2847,7 @@
    "price": 64.56,
    "currency": "CAD",
    "ret_1m": 5.06,
-   "dollar_volume_m": 51.9
+   "dollar_volume_m": 52.0
   },
   {
    "symbol": "MMM",
@@ -3015,7 +3022,7 @@
    "name": "United Parcel Service, Inc.",
    "momentum_12_1": 15.71,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 114.05,
    "currency": "USD",
@@ -3063,7 +3070,7 @@
    "name": "American Water Works Company, Inc.",
    "momentum_12_1": 15.11,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 151.26,
    "currency": "USD",
@@ -3135,7 +3142,6 @@
    "name": "The Walt Disney Company",
    "momentum_12_1": 14.11,
    "sources": [
-    "trending",
     "reddit"
    ],
    "price": 133.12,
@@ -3184,7 +3190,7 @@
    "name": "Berkshire Hathaway Inc.",
    "momentum_12_1": 13.9,
    "sources": [
-    "trending"
+    "listed_us"
    ],
    "price": 587.01,
    "currency": "USD",
@@ -3196,7 +3202,6 @@
    "name": "Walmart Inc.",
    "momentum_12_1": 13.79,
    "sources": [
-    "screens",
     "reddit"
    ],
    "price": 123.21,
@@ -3355,7 +3360,7 @@
    "name": "MSCI Inc.",
    "momentum_12_1": 10.83,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 648.12,
    "currency": "USD",
@@ -3427,7 +3432,7 @@
    "name": "Akamai Technologies, Inc.",
    "momentum_12_1": 9.7,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 122.62,
    "currency": "USD",
@@ -3487,7 +3492,7 @@
    "name": "Waste Management, Inc.",
    "momentum_12_1": 9.02,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 240.21,
    "currency": "USD",
@@ -3499,7 +3504,7 @@
    "name": "RTX Corporation",
    "momentum_12_1": 8.8,
    "sources": [
-    "listed_us"
+    "trending"
    ],
    "price": 207.66,
    "currency": "USD",
@@ -3620,7 +3625,7 @@
    "name": "BlackRock, Inc.",
    "momentum_12_1": 7.67,
    "sources": [
-    "reddit"
+    "listed_us"
    ],
    "price": 1104.59,
    "currency": "USD",
@@ -3649,7 +3654,7 @@
    "price": 220.1,
    "currency": "CAD",
    "ret_1m": -0.63,
-   "dollar_volume_m": 135.9
+   "dollar_volume_m": 136.1
   },
   {
    "symbol": "WCN.TO",
@@ -3709,7 +3714,7 @@
    "price": 43.22,
    "currency": "CAD",
    "ret_1m": -2.04,
-   "dollar_volume_m": 42.9
+   "dollar_volume_m": 43.0
   },
   {
    "symbol": "ULTA",
@@ -3781,7 +3786,7 @@
    "price": 2996.39,
    "currency": "CAD",
    "ret_1m": 9.15,
-   "dollar_volume_m": 247.5
+   "dollar_volume_m": 247.6
   },
   {
    "symbol": "TSN",
@@ -3848,7 +3853,7 @@
    "name": "American Tower Corporation",
    "momentum_12_1": 3.09,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 195.84,
    "currency": "USD",
@@ -3893,7 +3898,7 @@
   },
   {
    "symbol": "VMRK",
-   "name": "AvalonBay Communities, Inc.",
+   "name": "Vivmark Residential",
    "momentum_12_1": 1.12,
    "sources": [
     "listed_us"
@@ -4132,7 +4137,7 @@
    "name": "ResMed Inc.",
    "momentum_12_1": -3.28,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 237.44,
    "currency": "USD",
@@ -4144,7 +4149,7 @@
    "name": "Northrop Grumman Corporation",
    "momentum_12_1": -3.41,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 586.22,
    "currency": "USD",
@@ -4180,7 +4185,7 @@
    "name": "TE Connectivity plc",
    "momentum_12_1": -4.01,
    "sources": [
-    "listed_us"
+    "reddit"
    ],
    "price": 211.1,
    "currency": "USD",
@@ -4245,7 +4250,7 @@
    "price": 60.0,
    "currency": "CAD",
    "ret_1m": 0.38,
-   "dollar_volume_m": 180.0
+   "dollar_volume_m": 180.1
   },
   {
    "symbol": "CCI",
@@ -4278,7 +4283,8 @@
    "name": "Fox Corporation",
    "momentum_12_1": -6.68,
    "sources": [
-    "screens"
+    "screens",
+    "reddit"
    ],
    "price": 65.56,
    "currency": "USD",
@@ -4319,7 +4325,7 @@
    "price": 124.2,
    "currency": "CAD",
    "ret_1m": 5.35,
-   "dollar_volume_m": 76.8
+   "dollar_volume_m": 76.9
   },
   {
    "symbol": "FOXA",
@@ -4435,7 +4441,7 @@
    "name": "McDonald's Corporation",
    "momentum_12_1": -11.75,
    "sources": [
-    "reddit"
+    "trending"
    ],
    "price": 288.55,
    "currency": "USD",
